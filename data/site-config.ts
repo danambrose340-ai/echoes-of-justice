@@ -157,17 +157,7 @@ export const siteConfig: SiteConfig = {
     { id: 15, name: 'Child Protection Ombudsman of Colorado', desc: 'Independent state agency that investigates complaints about how child protection services were delivered.', tag: 'Family Defense', phone: '720-625-8640', url: 'https://coloradocpo.org/' },
     { id: 16, name: 'Office of Respondent Parents’ Counsel', desc: 'Court-appointed lawyers and parent advocates for indigent parents in dependency and neglect cases.', tag: 'Family Defense', phone: '303-731-8770', url: 'https://coloradoorpc.org/' },
   ],
-  merch: [
-    { id: 1, name: 'Echo Tee — Black', desc: 'Simple, bold signature tee. Proceeds support mission activities.', collection: 'Awareness', price: 32, size: 'S / M / L / XL / 2XL', img: '/images/merch/echo-tee.jpg' },
-    { id: 2, name: 'Remembrance Hoodie', desc: 'Soft heavyweight hoodie with memorial marking.', collection: 'Remembrance', price: 58, size: 'S / M / L / XL / 2XL / 3XL', img: '/images/merch/remembrance-hoodie.jpg' },
-    { id: 3, name: 'Justice Long Sleeve', desc: 'Minimal design for everyday wear.', collection: 'Justice', price: 42, size: 'S / M / L / XL / 2XL', img: '/images/merch/justice-long-sleeve.jpg' },
-    { id: 4, name: 'Awareness Cap', desc: 'Structured cap in black.', collection: 'Awareness', price: 26, size: 'One Size', img: '/images/merch/awareness-cap.jpg' },
-    { id: 5, name: 'Memorial Wristband', desc: 'Silicone wristband for awareness and remembrance.', collection: 'Remembrance', price: 6, size: 'One Size', img: '/images/merch/memorial-wristband.jpg' },
-    { id: 6, name: 'Echo Sticker Pack', desc: 'Set of durable sticker designs.', collection: 'Accessories', price: 12, size: 'Pack of 5', img: '/images/merch/echo-stickers.jpg' },
-    { id: 7, name: 'Voices Tee — White', desc: 'Designed to amplify voices, not silence them.', collection: 'Voices', price: 34, size: 'S / M / L / XL / 2XL', img: '/images/merch/voices-tee.jpg' },
-    { id: 8, name: 'Limited Edition Hoodie — Charcoal', desc: 'Small-batch drop. Numbered design.', collection: 'Remembrance', price: 74, size: 'S / M / L / XL', img: '/images/merch/limited-hoodie.jpg' },
-    { id: 9, name: 'Awareness Tote Bag', desc: 'Canvas tote with mission messaging.', collection: 'Accessories', price: 22, size: 'One Size', img: '/images/merch/awareness-tote.jpg' },
-  ],
+  merch: [],
   faqs: [
     {
       id: 1,
