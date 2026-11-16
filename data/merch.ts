@@ -2,7 +2,16 @@ export type MerchStyle = 'tee' | 'hoodie';
 export type MerchColor = 'white' | 'gray' | 'black';
 export type MerchSide = 'front' | 'back';
 
-export type ApparelGroup = 'The Collection' | 'Memorial' | 'Message Designs';
+// An item is for sale once it has an offer: the price charged on the print
+// partner's store and the link to that product's page there. Checkout, sales
+// tax and shipping all happen on the partner's site. Items without an offer
+// show "Coming soon". A price here must match the partner store exactly.
+export interface MerchOffer {
+  price: number; // US dollars, before shipping and tax
+  url: string; // https link to the product on the print partner's store
+}
+
+export type ApparelGroup ='The Collection' | 'Memorial' | 'Message Designs';
 
 export interface ApparelItem {
   slug: string;
@@ -15,6 +24,7 @@ export interface ApparelItem {
   backPrint: string;
   mainSide: MerchSide;
   hidden?: boolean;
+  offers?: Partial<Record<MerchStyle, MerchOffer>>;
 }
 
 export interface AccessoryItem {
@@ -23,6 +33,7 @@ export interface AccessoryItem {
   group: 'Accessories';
   description: string;
   img: string;
+  offer?: MerchOffer;
 }
 
 export const apparel: ApparelItem[] = [

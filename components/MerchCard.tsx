@@ -4,6 +4,7 @@ import type {
   AccessoryItem,
   ApparelItem,
   MerchColor,
+  MerchOffer,
   MerchSide,
   MerchStyle,
 } from '@/data/merch';
@@ -24,9 +25,28 @@ const SIDES: { value: MerchSide; label: string }[] = [
   { value: 'back', label: 'Back' },
 ];
 
-function ComingSoon() {
+function Availability({ offer, label }: { offer?: MerchOffer; label: string }) {
+  if (!offer || !offer.url.startsWith('https://')) {
+    return (
+      <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Coming soon</p>
+    );
+  }
   return (
-    <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-gray-500">Coming soon</p>
+    <div className="mt-4 flex items-center justify-between gap-3">
+      <p className="text-lg font-bold text-white">
+        {`$${offer.price.toFixed(2)}`}
+        <span className="ml-2 text-xs font-normal text-gray-500">plus shipping and tax</span>
+      </p>
+      <a
+        href={offer.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`Buy ${label} (opens our print partner's store in a new tab)`}
+        className="rounded bg-deep-red px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-red-800"
+      >
+        Buy
+      </a>
+    </div>
   );
 }
 
@@ -100,7 +120,7 @@ export function ApparelCard({ item }: { item: ApparelItem }) {
           <span className="font-semibold text-gray-300">Back:</span> {item.backLine}
         </li>
       </ul>
-      <ComingSoon />
+      <Availability offer={item.offers?.[style]} label={`${item.name} ${style}`} />
     </article>
   );
 }
@@ -113,7 +133,7 @@ export function AccessoryCard({ item }: { item: AccessoryItem }) {
       </div>
       <h3 className="font-serif text-lg font-bold">{item.name}</h3>
       <p className="mt-1 flex-1 text-sm text-gray-400">{item.description}</p>
-      <ComingSoon />
+      <Availability offer={item.offer} label={item.name} />
     </article>
   );
 }
