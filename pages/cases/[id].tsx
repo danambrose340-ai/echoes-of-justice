@@ -2,7 +2,6 @@ import { GetServerSideProps } from 'next';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRouter } from 'next/router';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import EditorialBadge, { EditorialBadgeType } from '@/components/EditorialBadge';
@@ -42,7 +41,6 @@ export const getServerSideProps: GetServerSideProps<Props> = async (ctx) => {
 };
 
 export default function CaseDetailPage({ caseItem, related }: Props) {
-  const router = useRouter();
 
   const share = () => {
     if (typeof navigator === 'undefined' || !navigator.share) return;
@@ -74,15 +72,15 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
       <div className="min-h-screen bg-justice-black text-white">
         <Header />
         <main className="mx-auto max-w-4xl px-4 py-10">
-          <button
-            onClick={() => router.back()}
+          <Link
+            href="/cases"
             className="mb-8 inline-flex items-center gap-2 rounded text-sm text-gray-400 transition hover:text-white"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
-            Back
-          </button>
+            Back to all cases
+          </Link>
 
           <article>
             <div className="mb-8 flex flex-wrap items-center gap-3">

@@ -2,7 +2,6 @@ import { GetServerSideProps } from 'next';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRouter } from 'next/router';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { siteConfig } from '@/data/site-config';
@@ -25,7 +24,6 @@ export const getServerSideProps: GetServerSideProps<Props> = async (ctx) => {
 };
 
 export default function MissingPersonDetailPage({ person }: Props) {
-  const router = useRouter();
   const agencyCaseNumber = person.lawEnforcement?.caseNumber || person.caseOnFile;
 
   const physicalDetails = [
@@ -50,15 +48,15 @@ export default function MissingPersonDetailPage({ person }: Props) {
       <div className="min-h-screen bg-justice-black text-white">
         <Header />
         <main className="mx-auto max-w-4xl px-4 py-10">
-          <button
-            onClick={() => router.back()}
+          <Link
+            href="/missing"
             className="mb-8 inline-flex items-center gap-2 rounded text-sm text-gray-400 transition hover:text-white"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>
-            Back
-          </button>
+            Back to missing persons
+          </Link>
 
           <div className="rounded border border-red-900 bg-red-900/20 p-4 text-sm text-red-200" role="note">
             <strong>If someone is in immediate danger, call 911.</strong> If you have information
