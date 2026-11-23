@@ -1,7 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { AccessoryCard, ApparelCard } from '@/components/MerchCard';
-import { accessories, apparel } from '@/data/merch';
+import { accessories, apparel, ORDERING_OPEN } from '@/data/merch';
 import type { ApparelGroup } from '@/data/merch';
 
 const APPAREL_GROUPS: ApparelGroup[] = ['The Collection', 'Memorial', 'Message Designs'];
@@ -23,8 +23,9 @@ export default function MerchPage() {
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Community Store</p>
           <h1 className="mt-2 font-serif text-4xl font-bold">Merchandise</h1>
           <p className="mt-3 max-w-2xl text-gray-400">
-            The Echoes of Justice collection. Ordering is not open yet. Prices, sizes and shipping
-            details will be posted here when it opens.
+            {ORDERING_OPEN
+              ? 'The Echoes of Justice collection. Tees and hoodies are printed to order and shipped by our print partner. Pick a style and color, then choose Buy to select your size and check out on their store. Accessories are coming soon.'
+              : 'The Echoes of Justice collection. Ordering is not open yet. Prices, sizes and shipping details will be posted here when it opens.'}
           </p>
         </header>
 

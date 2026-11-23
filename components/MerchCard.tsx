@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Image from 'next/image';
+import { apparelOffer } from '@/data/merch';
 import type {
   AccessoryItem,
   ApparelItem,
@@ -120,7 +121,10 @@ export function ApparelCard({ item }: { item: ApparelItem }) {
           <span className="font-semibold text-gray-300">Back:</span> {item.backLine}
         </li>
       </ul>
-      <Availability offer={item.offers?.[style]} label={`${item.name} ${style}`} />
+      <Availability
+        offer={apparelOffer(item, style, color)}
+        label={`${item.name} ${style} in ${color}`}
+      />
     </article>
   );
 }

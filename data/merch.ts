@@ -24,7 +24,7 @@ export interface ApparelItem {
   backPrint: string;
   mainSide: MerchSide;
   hidden?: boolean;
-  offers?: Partial<Record<MerchStyle, MerchOffer>>;
+  storeSlug?: string; // start of this design's product links on the print partner's store
 }
 
 export interface AccessoryItem {
@@ -34,6 +34,29 @@ export interface AccessoryItem {
   description: string;
   img: string;
   offer?: MerchOffer;
+}
+
+// Flip to true once the print partner's shop is live. While false, every
+// apparel item shows "Coming soon" and no Buy link is rendered.
+export const ORDERING_OPEN = false;
+
+const STORE_PRODUCTS = 'https://echoes-of-justice-shop.fourthwall.com/products';
+const APPAREL_PRICES: Record<MerchStyle, number> = { tee: 29.99, hoodie: 49.99 };
+
+// The store carries each design as two listings per garment, because one print
+// file cannot suit both dark and light fabric: a "Black" listing with gold and
+// red artwork, and a "White & Gray" listing with black and red artwork.
+export function apparelOffer(
+  item: ApparelItem,
+  style: MerchStyle,
+  color: MerchColor,
+): MerchOffer | undefined {
+  if (!ORDERING_OPEN || !item.storeSlug) return undefined;
+  const listing = color === 'black' ? 'black' : 'white-gray';
+  return {
+    price: APPAREL_PRICES[style],
+    url: `${STORE_PRODUCTS}/${item.storeSlug}-${style}-${listing}`,
+  };
 }
 
 export const apparel: ApparelItem[] = [
@@ -49,6 +72,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'legacy-front',
     backPrint: 'legacy-back',
     mainSide: 'back',
+    storeSlug: 'legacy-some-voices-never-fade',
   },
   {
     slug: 'loyalty',
@@ -61,6 +85,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'loyalty-front',
     backPrint: 'loyalty-back',
     mainSide: 'back',
+    storeSlug: 'loyalty-every-voice-leaves-a-mark',
   },
   {
     slug: 'minimal',
@@ -73,6 +98,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'minimal-front',
     backPrint: 'minimal-back',
     mainSide: 'back',
+    storeSlug: 'minimal-justice-echoes-forever',
   },
   {
     slug: 'pressure',
@@ -86,6 +112,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'pressure-front',
     backPrint: 'pressure-back',
     mainSide: 'front',
+    storeSlug: 'pressure-creates-power',
   },
   {
     slug: 'truth',
@@ -98,6 +125,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'truth-front',
     backPrint: 'truth-back',
     mainSide: 'back',
+    storeSlug: 'truth-built-from-truth',
   },
   {
     slug: 'justice-delayed',
@@ -110,6 +138,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'blue-eoj-front',
     backPrint: 'justice-delayed-back',
     mainSide: 'back',
+    storeSlug: 'justice-delayed-is-justice-denied',
   },
   {
     slug: 'every-voice-matters',
@@ -123,6 +152,7 @@ export const apparel: ApparelItem[] = [
     frontPrint: 'mountain-front',
     backPrint: 'every-voice-matters-back',
     mainSide: 'back',
+    storeSlug: 'every-voice-matters',
   },
 ];
 
