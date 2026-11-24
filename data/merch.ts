@@ -36,9 +36,9 @@ export interface AccessoryItem {
   offer?: MerchOffer;
 }
 
-// Flip to true once the print partner's shop is live. While false, every
+// True while the print partner's shop is live. When false, every
 // apparel item shows "Coming soon" and no Buy link is rendered.
-export const ORDERING_OPEN = false;
+export const ORDERING_OPEN = true;
 
 const STORE_PRODUCTS = 'https://echoes-of-justice-shop.fourthwall.com/products';
 const APPAREL_PRICES: Record<MerchStyle, number> = { tee: 29.99, hoodie: 49.99 };
