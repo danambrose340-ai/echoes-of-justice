@@ -11,9 +11,36 @@ export interface NewsItem {
   caseSlug?: string;
 }
 
-export const newsLastChecked = 'November 16, 2026';
+export const newsLastChecked = 'November 29, 2026';
 
 export const newsItems: NewsItem[] = [
+  {
+    date: 'November 24, 2026',
+    title: 'Court motion delays release of video from the November 4 Colorado Springs police shooting',
+    source: 'Colorado Springs Gazette',
+    url: 'https://gazette.com/2026/11/24/cspd-briefing-on-shooting-of-homicide-suspect-delayed-by-court-motion/',
+    summary:
+      'Police say a pending motion by the lawyers for Davijo Velarde, 27, temporarily blocks the department from releasing its briefing video of officers shooting him at the Aviator Apartments. The department normally releases such videos within three weeks. Velarde is charged in a separate homicide and has not been convicted.',
+    topic: 'Police accountability',
+  },
+  {
+    date: 'November 19, 2026',
+    title: 'Man shot by Colorado Springs police on November 13 identified as Ramon McKoy, 41',
+    source: 'Colorado Springs Gazette',
+    url: 'https://gazette.com/2026/11/19/man-shot-injured-by-colorado-springs-police-identified-as-41-year-old/',
+    summary:
+      'Court documents say officers were called to the Shadow Mountain Apartments by a woman who reported that a man had threatened her, and that he broke free when officers tried to arrest him. McKoy survived and faces weapon, resisting-arrest and obstruction charges. The account comes from police court filings and has not been tested in court.',
+    topic: 'Police accountability',
+  },
+  {
+    date: 'November 17, 2026',
+    title: 'Woman killed by Colorado Springs police at a Circle K identified as Kathy Straub, 61',
+    source: 'Colorado Springs Gazette',
+    url: 'https://gazette.com/2026/11/17/alleged-robber-killed-by-police-in-colorado-springs-identified/',
+    summary:
+      'The El Paso County Sheriff\'s Office says Straub pointed a gun at officers responding to a reported armed robbery on November 12 and did not drop it. A fundraising page for her funeral says she was in a mental health crisis. She had no public criminal case history in Colorado. A police briefing video is expected by December 3.',
+    topic: 'Police accountability',
+  },
   {
     date: 'November 13, 2026',
     title: 'Colorado Springs police shoot a man near Austin Bluffs Parkway, the third police shooting in nine days',
@@ -30,6 +57,24 @@ export const newsItems: NewsItem[] = [
     url: 'https://gazette.com/2026/11/12/woman-dies-in-officer-involved-shooting-at-colorado-springs-circle-k/',
     summary:
       'Responding to a reported armed robbery shortly after midnight, police say they found a woman holding a gun who pointed it at officers and did not drop it. One officer fired, and she died at the scene. She has not been publicly identified.',
+    topic: 'Police accountability',
+  },
+  {
+    date: 'November 10, 2026',
+    title: 'Teen charged as an adult gets 34 years for shooting a Pueblo police captain',
+    source: 'Colorado Springs Gazette',
+    url: 'https://gazette.com/2026/11/10/juvenile-charged-as-adult-sentenced-in-shooting-pueblo-police-captain/',
+    summary:
+      'The 10th Judicial District Attorney\'s Office says a person who was 16 at the time pleaded guilty to first-degree assault and attempted first-degree assault for an April 28, 2025 shooting during a police pursuit in Pueblo. The captain and the teen were both wounded and both survived.',
+    topic: 'Courts',
+  },
+  {
+    date: 'November 5, 2026',
+    title: 'Four Lakewood police agents shot on an RTD bus; Agent Nic Graham killed',
+    source: 'Colorado Springs Gazette',
+    url: 'https://gazette.com/2026/11/05/lakewood-police-investigating-officer-shooting-near-colfax-avenue/',
+    summary:
+      'Lakewood police say a man opened fire as agents tried to contact him on a bus at West Colfax Avenue and Wadsworth Boulevard. Agent Nic Graham, who joined the department in 2019, was killed, three other agents and a civilian were wounded, and the man was shot and died at the scene.',
     topic: 'Police accountability',
   },
   {
