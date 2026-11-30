@@ -131,3 +131,59 @@ export const policeShootings: PoliceShooting[] = [
     sourceUrl: GAZETTE_TALLY,
   },
 ];
+
+// Long-run Colorado totals shown on the home page. Each figure is copied from
+// the named source and covers only the period that source covers. No published
+// record counts people killed or injured by police, or officers injured, back
+// to 1926, so those three figures start where the records start. Red is harm
+// caused by police; blue is harm to police.
+export interface TollFigure {
+  tone: 'red' | 'blue';
+  value: string;
+  label: string;
+  period: string;
+  note: string;
+  sourceName: string;
+  sourceUrl: string;
+}
+
+export const tollLastChecked = 'November 29, 2026';
+
+export const tollFigures: TollFigure[] = [
+  {
+    tone: 'red',
+    value: '375',
+    label: 'People shot and killed by police',
+    period: '2015 to 2024',
+    note: 'Fatal police shootings in Colorado. The database began in 2015 and stopped updating at the end of 2024. Deaths by other means are not counted.',
+    sourceName: 'Washington Post Fatal Force database',
+    sourceUrl: 'https://github.com/washingtonpost/data-police-shootings',
+  },
+  {
+    tone: 'red',
+    value: 'About 150',
+    label: 'People shot and wounded by police',
+    period: 'January 2010 to June 2019',
+    note: 'The state reported that 31% of the 480 people involved in police shootings were wounded. It published the percentage, not the count.',
+    sourceName: 'Colorado Division of Criminal Justice, Senate Bill 15-217 report',
+    sourceUrl: 'https://cdpsdocs.state.co.us/ors/docs/reports/2020-Officer_Involved_Shooting-Rpt.pdf',
+  },
+  {
+    tone: 'blue',
+    value: '229',
+    label: 'Officers who died in the line of duty',
+    period: '1926 to 2026',
+    note: 'Every Colorado line-of-duty death in the last 100 years, from all causes, including gunfire, assaults, crashes and illness.',
+    sourceName: 'Officer Down Memorial Page',
+    sourceUrl: 'https://www.odmp.org/search/browse/colorado',
+  },
+  {
+    tone: 'blue',
+    value: 'About 60',
+    label: 'Officers wounded in shootings',
+    period: 'January 2010 to June 2019',
+    note: 'The state reported that 8% of the 793 officers involved in police shootings were wounded. No public record counts critical injuries to officers.',
+    sourceName: 'Colorado Division of Criminal Justice, Senate Bill 15-217 report',
+    sourceUrl: 'https://cdpsdocs.state.co.us/ors/docs/reports/2020-Officer_Involved_Shooting-Rpt.pdf',
+  },
+];

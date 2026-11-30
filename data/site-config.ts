@@ -19,6 +19,60 @@ export const siteConfig: SiteConfig = {
   ],
   cases: [
     {
+      id: 7,
+      slug: 'michael-foster',
+      name: 'Michael Foster',
+      img: '',
+      date: 'February 2026',
+      incidentDate: 'February 2, 2026',
+      location: 'Colorado Springs, El Paso County, CO',
+      status: 'Ruled justified · criminal case pending',
+      summary:
+        'Michael Foster, 35, was shot by two Colorado Springs police officers near East Bijou Street on February 2, 2026, in an encounter in which an officer was also shot in the leg. Foster survived. The district attorney ruled the officers\' gunfire justified in July 2026. Foster faces criminal charges and his defense has said it will contest them at trial.',
+      facts:
+        'Shot by Colorado Springs police officers Daniel Mork and Steven Mibert on February 2, 2026. Officer Mork was shot in the leg. The 4th Judicial District Attorney ruled the shooting justified on July 15, 2026. Charges against Foster are pending and he is presumed innocent.',
+      meta: '4th Judicial District Attorney review released July 15, 2026 · Investigated by the El Paso County Sheriff\'s Office · Record last checked November 29, 2026',
+      content: [
+        {
+          type: 'verified',
+          heading: 'What the public record shows',
+          text: 'About 1:30 p.m. on February 2, 2026, Colorado Springs police officers shot Michael Foster, 35, in the 2600 block of East Bijou Street, near Balfour Avenue. Officer Daniel Mork was shot in the leg in the same encounter. The El Paso County Sheriff\'s Office, which investigated because the shooting involved Colorado Springs officers, identified Foster two days later and said the officer had serious but non-life-threatening injuries and that Foster was in critical condition. Foster survived, was released from the hospital into the custody of the sheriff\'s office, and was charged in connection with the shooting. Both officers had body cameras running.',
+        },
+        {
+          type: 'allegation',
+          heading: 'The official account',
+          text: 'The district attorney\'s review, as reported by KKTV, says officers Mork and Mibert were patrolling East Bijou Street when Mork saw a man leave a suspected illegal gambling site and believed he matched the description of a suspect in a murder and kidnapping case. The officers then learned that suspect had been arrested days earlier. The review says they decided to contact the man, later identified as Foster, because of his clothing: a zipped black hoodie and a balaclava-style mask. Mibert yelled "Stop. Police." and Foster ran. According to the review, Foster ran into an enclosed area near a house, turned with a gun in his hand, and he and Mork fired almost at the same moment. Mork was hit in the leg and Foster in the right arm; Foster fell and dropped his gun. The review says Foster got up and ran, Mibert tackled him twice, and the second time Foster reached for Mibert\'s gun and touched it. Mibert fired five times and hit Foster several times. The district attorney concluded the officers\' use of force was justified. The office said its report was kept short because the criminal case against Foster is still open.',
+        },
+        {
+          type: 'allegation',
+          heading: 'What is disputed',
+          text: 'Foster\'s public defender told the court the defense will contest the allegations at trial. The Gazette reported that a still image from the police department\'s own briefing video shows Foster on the ground and empty-handed one second before Mibert fired. At a court hearing in May 2026, Mibert testified that Foster tried to grab his gun; a prosecutor argued a photograph supports that. Members of the Colorado Springs Alliance Against Racist and Political Repression, who have been in contact with Foster\'s family, told the Gazette that Foster knew Officer Mork and had reason to fear him. These are claims, not findings. No court has ruled on them.',
+        },
+        {
+          type: 'verified',
+          heading: 'The earlier lawsuit',
+          text: 'In 2023, Foster filed a lawsuit without a lawyer accusing Mork and other officers of assaulting him during an arrest in a King Soopers parking lot on January 31, 2023. The complaint said he was hospitalized with a broken orbital bone and had lasting injuries. District Judge Eric Bentley dismissed the lawsuit in October 2023, writing that the complaint did not give enough detail to overcome qualified immunity and named the police department instead of the city. The sheriff\'s detective who investigated the 2026 shooting testified that Mork was present at the 2023 arrest but was not involved in it. The police department declined to comment on the lawsuit.',
+        },
+      ],
+      timeline: [
+        { date: 'January 31, 2023', event: 'Foster is arrested in a King Soopers parking lot at Austin Bluffs Parkway and Academy Boulevard. He later sues, alleging officers assaulted him.' },
+        { date: 'October 2023', event: 'A district judge dismisses Foster\'s lawsuit.' },
+        { date: 'February 2, 2026', event: 'Foster and Officer Daniel Mork are both shot near East Bijou Street and Balfour Avenue. Officer Steven Mibert fires five more shots at Foster.' },
+        { date: 'February 4, 2026', event: 'The El Paso County Sheriff\'s Office identifies Foster and says charges are pending.' },
+        { date: 'May 20, 2026', event: 'At a court hearing, officers and the lead detective testify. Foster\'s defense says it will contest the charges at trial.' },
+        { date: 'July 15, 2026', event: 'The 4th Judicial District Attorney announces that the officers\' use of force was justified.' },
+      ],
+      documents: [
+        { title: 'Suspect identified in Colorado Springs police officer-involved shooting Monday (The Gazette, February 4, 2026)', url: 'https://gazette.com/2026/02/04/suspect-identified-in-colorado-springs-police-officer-involved-shooting-monday/', type: 'News report' },
+        { title: 'Suspect tied to Colorado Springs police shooting sued involved officer years prior, records show (The Gazette, May 21, 2026)', url: 'https://gazette.com/2026/05/21/suspect-tied-to-colorado-springs-police-shooting-sued-involved-officer-years-prior-records-show/', type: 'News report' },
+        { title: 'District Attorney\'s Office rules officer-involved shooting in Colorado Springs justified (KKTV, July 15, 2026)', url: 'https://www.kktv.com/2026/07/15/district-attorneys-office-rules-officer-involved-shooting-colorado-springs-justified/', type: 'News report on DA review' },
+      ],
+      officialCaseInfo: {
+        caseNumber: 'Not published in the sources reviewed',
+        agency: 'El Paso County Sheriff\'s Office (investigating agency)',
+      },
+    },
+    {
       id: 5,
       slug: 'richard-ward',
       name: 'Richard Ward',
