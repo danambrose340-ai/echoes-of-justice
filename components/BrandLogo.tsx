@@ -249,10 +249,9 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
   };
 }
 
-// The Front Range as it looks from Colorado Springs, facing west: Cheyenne Mountain low on
-// the left, Almagre and then the broad snow-covered dome of Pikes Peak in the middle with
-// Cameron Cone in front of it, and the long flat Rampart Range running off to the right.
-// Blue with distance, the way the range reads from town.
+// Illustrated Rocky Mountains: sharp snow-capped peaks, blue with distance. The peaks are
+// spaced unevenly, with shoulders and saddles between them and a nearer range overlapping
+// in front, so the range reads like real terrain rather than an even row of triangles.
 function Mountains() {
   const fade = 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)';
   return (
@@ -273,13 +272,8 @@ function Mountains() {
           <stop offset="0.5" stopColor="#35557F" />
           <stop offset="0.8" stopColor="#152A45" />
         </linearGradient>
-        <linearGradient id="tnco-snow" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="66" y2="152">
-          <stop offset="0" stopColor="#FFFFFF" stopOpacity="0.95" />
-          <stop offset="0.45" stopColor="#FFFFFF" stopOpacity="0.7" />
-          <stop offset="1" stopColor="#FFFFFF" stopOpacity="0" />
-        </linearGradient>
         <linearGradient id="tnco-mid" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0.32" stopColor="#2B4A72" />
+          <stop offset="0.3" stopColor="#2B4A72" />
           <stop offset="0.75" stopColor="#0F1F35" />
         </linearGradient>
         <linearGradient id="tnco-near" x1="0" x2="0" y1="0" y2="1">
@@ -288,25 +282,29 @@ function Mountains() {
         </linearGradient>
       </defs>
       <rect width="1000" height="620" fill="url(#tnco-glow)" />
-      {/* Pikes Peak massif, Almagre to its left, Rampart Range to its right */}
+      {/* Far range: five main peaks at uneven spacing and height */}
       <path
-        d="M0 620V236l40-6 38-9 34-4 30-10 34-6 30-14 26-6 28-16 24-4 22-10 20 2 18 8 16 12 14-4 16-18 18-14 16-22 18-12 16-20 20-10 18-6 22 1 20 6 18 10 16 14 20 8 18 14 22 10 20 16 24 8 22 14 26 8 26 12 30 4 28 8 34 2 36 4 40-2 36 4H1000V620z"
+        d="M0 620V255L60 232 100 242 150 172 178 204 205 196 245 236 270 205 300 140 330 182 352 170 400 226 440 180 470 128 488 140 520 55 548 104 566 96 590 150 610 122 640 176 690 222 730 180 760 150 790 108 815 150 835 142 880 214 905 200 930 184 960 222 1000 236V620z"
         fill="url(#tnco-far)"
+        stroke="#C9A227"
+        strokeOpacity="0.5"
+        strokeWidth="2"
+        strokeLinejoin="round"
       />
-      {/* Snow above treeline on Pikes Peak, thinning out downhill */}
+      {/* Snow caps */}
       <path
-        d="M436 139l14-18 16-20 20-10 18-6 22 1 20 6 18 10 16 14 20 8 18 14 22 10 14 11-18 4-14-9-10 16-16-18-12 22-16-26-12 24-16-28-12 26-16-22-12 24-16-16-12 18-14-10-10 12z"
-        fill="url(#tnco-snow)"
+        d="M520 55L542 94 532 88 524 104 514 90 507 91zM300 140L321 169 311 164 303 178 294 166 287 169zM790 108L807 137 798 131 791 145 782 133 772 133zM150 172L167 191 158 188 151 198 143 189 135 193zM610 122L620 141 613 137 608 146 603 138 598 139z"
+        fill="#FFFFFF"
+        fillOpacity="0.92"
       />
-      {/* Front-range foothills: Cheyenne Mountain (left) and Cameron Cone (centre) */}
+      {/* Nearer range, overlapping the valleys of the far one */}
       <path
-        d="M0 620V300l36-18 40-26 36-20 30-10 36-4 34 4 28 14 30 18 30 10 28-8 30-20 26-22 22-6 20 14 24 20 30 12 34 4 30-12 30-10 28 6 30 12 36 8 40-6 44 4 46 8 44-2 40 6H1000V620z"
+        d="M0 620V290L70 250 120 265 200 210 250 250 290 235 370 270 450 215 500 245 560 195 620 250 680 230 740 260 830 205 880 245 940 225 1000 255V620z"
         fill="url(#tnco-mid)"
-        transform="translate(0 -28)"
       />
-      {/* Low hills at the edge of town */}
+      {/* Low hills */}
       <path
-        d="M0 620V372l70-22 80 10 90-24 90 18 100-26 90 20 100-16 90 22 90-18 100 16 100-14H1000V620z"
+        d="M0 620V372l70-22 80 10 90-24 90 18 100-26 90 20 100-16 90 22 90-18 100 16 100-14V620z"
         fill="url(#tnco-near)"
       />
     </svg>
