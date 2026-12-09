@@ -107,7 +107,7 @@ export default function VolunteerPage() {
           </div>
 
           <button type="submit" disabled={status === 'sending'}
-            className="w-full rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60">
+            className="w-full btn rounded-full bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60">
             {status === 'sending' ? 'Submitting…' : 'Submit Application'}
           </button>
           {status === 'sent' && (

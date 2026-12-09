@@ -63,7 +63,7 @@ export default function ShareStoryPage() {
             <input type="checkbox" name="publication_consent" value="yes" checked={consent} onChange={(event) => setConsent(event.target.checked)} required className="mt-1 h-4 w-4 accent-forest" />
             <span>I am authorized to share this remembrance for review. I understand this submission alone does not authorize publication; Their Names Carry On will request separate explicit consent before publishing.</span>
           </label>
-          <button type="submit" disabled={status === 'sending' || !consent} className="w-full rounded bg-forest px-6 py-3 font-semibold text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-50">
+          <button type="submit" disabled={status === 'sending' || !consent} className="w-full btn rounded-full bg-forest px-6 py-3 font-semibold text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-50">
             {status === 'sending' ? 'Submitting…' : 'Send remembrance for review'}
           </button>
           {status === 'sent' && <p role="status" className="rounded bg-emerald-900/30 p-4 text-sm text-emerald-300">Thank you. Your remembrance was sent for review; it has not been published.</p>}

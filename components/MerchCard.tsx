@@ -43,7 +43,7 @@ function Availability({ offer, label }: { offer?: MerchOffer; label: string }) {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Buy ${label} (opens our print partner's store in a new tab)`}
-        className="rounded bg-forest px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light"
+        className="btn rounded-full bg-forest px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light"
       >
         Buy
       </a>

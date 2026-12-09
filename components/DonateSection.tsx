@@ -47,7 +47,7 @@ export default function DonateSection() {
             <button
               key={preset}
               onClick={() => setAmount(preset)}
-              className={`rounded border px-3 py-3 text-center transition ${
+              className={`rounded-full border px-3 py-3 text-center transition ${
                 amount === preset
                   ? 'border-gold bg-forest/10 text-white'
                   : 'border-gray-700 text-gray-300 hover:border-gray-500'
@@ -80,7 +80,7 @@ export default function DonateSection() {
                 key={f}
                 onClick={() => setFrequency(f)}
                 aria-pressed={frequency === f}
-                className={`rounded border px-4 py-2 text-sm uppercase tracking-wider transition ${
+                className={`rounded-full border px-4 py-2 text-sm uppercase tracking-wider transition ${
                   frequency === f
                     ? 'border-gold bg-forest/10 text-white'
                     : 'border-gray-700 text-gray-400 hover:border-gray-500'
@@ -98,7 +98,7 @@ export default function DonateSection() {
 
         <button
           onClick={handleDonate}
-          className="mt-6 w-full rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.96]"
+          className="mt-6 w-full btn rounded-full bg-forest px-6 py-3 font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.96]"
         >
           {frequency === 'monthly' ? 'Give monthly' : `Donate $${amount}`}
         </button>

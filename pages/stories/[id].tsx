@@ -114,7 +114,7 @@ export default function StoryDetailPage({ story }: Props) {
             </p>
             <Link
               href="/contact"
-              className="mt-6 inline-flex items-center justify-center rounded bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-forest-light"
+              className="mt-6 inline-flex items-center justify-center btn rounded-full bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-forest-light"
             >
               Share Your Story
             </Link>

@@ -47,26 +47,26 @@ export default function Header() {
           <BrandLogo className="h-20" />
         </Link>
 
-        <div className="hidden items-center gap-3 whitespace-nowrap text-[13px] uppercase tracking-wider text-gray-300 xl:flex">
+        <div className="hidden items-center gap-1 whitespace-nowrap text-[11px] font-semibold uppercase tracking-wide text-gray-200 xl:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={`hover:text-white transition ${item.wideOnly ? 'hidden xl:block' : ''}`}
+              className={`btn rounded-full border border-gray-700 px-2.5 transition hover:text-white ${item.wideOnly ? 'hidden xl:inline-flex' : ''}`}
             >
               {item.label}
             </Link>
           ))}
           <Link
             href="/donate"
-            className="rounded bg-forest px-4 py-2 text-white transition hover:bg-forest-light active:scale-[0.96]"
+            className="btn rounded-full bg-forest px-4 text-white transition hover:bg-forest-light active:scale-[0.96]"
           >
             Donate
           </Link>
         </div>
 
         <button
-          className="flex h-11 w-11 items-center justify-center rounded text-white xl:hidden"
+          className="flex h-11 w-11 items-center justify-center btn rounded-full text-white xl:hidden"
           aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
           aria-controls="mobileMenu"
           aria-expanded={mobileOpen}
@@ -93,14 +93,14 @@ export default function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="rounded px-3 py-3 text-sm uppercase tracking-wider text-gray-300 hover:bg-gray-900 hover:text-white"
+                className="btn rounded-full border border-gray-700 px-4 py-3 text-sm uppercase tracking-wider text-gray-200 hover:text-white"
               >
                 {item.label}
               </Link>
             ))}
             <Link
               href="/donate"
-              className="rounded bg-forest px-3 py-3 text-center text-sm uppercase tracking-wider text-white hover:bg-forest-light"
+              className="btn rounded-full bg-forest px-3 py-3 text-center text-sm uppercase tracking-wider text-white hover:bg-forest-light"
             >
               Donate
             </Link>

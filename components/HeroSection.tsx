@@ -23,13 +23,13 @@ export default function HeroSection() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/share-story"
-            className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light active:scale-[0.96]"
+            className="btn rounded-full bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light active:scale-[0.96]"
           >
             Share Your Story
           </Link>
           <Link
             href="/donate"
-            className="rounded border border-gray-500 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white hover:text-white active:scale-[0.96]"
+            className="btn rounded-full border border-gray-500 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white hover:text-white active:scale-[0.96]"
           >
             Support Our Mission
           </Link>

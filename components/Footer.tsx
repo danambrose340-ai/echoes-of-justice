@@ -22,7 +22,7 @@ export default function Footer() {
                   key={link.platform}
                   href={link.url}
                   aria-label={link.label}
-                  className="flex h-10 w-10 items-center justify-center rounded border border-gray-700 text-sm text-gray-400 transition hover:border-gold hover:text-white"
+                  className="flex h-10 w-10 items-center justify-center btn rounded-full border border-gray-700 text-sm text-gray-400 transition hover:border-gold hover:text-white"
                 >
                   {link.platform.charAt(0)}
                 </a>

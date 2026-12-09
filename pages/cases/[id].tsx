@@ -89,7 +89,7 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
               </span>
               <button
                 onClick={share}
-                className="inline-flex items-center gap-2 rounded border border-gray-700 px-4 py-2 text-sm text-gray-300 transition hover:border-gold hover:text-white"
+                className="inline-flex items-center gap-2 btn rounded-full border border-gray-700 px-4 py-2 text-sm text-gray-300 transition hover:border-gold hover:text-white"
               >
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <circle cx="18" cy="5" r="3" />

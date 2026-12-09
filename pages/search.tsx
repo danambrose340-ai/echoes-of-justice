@@ -89,7 +89,7 @@ export default function SearchPage() {
           <button
             type="submit"
             disabled={loading || !query.trim()}
-            className="rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60"
+            className="btn rounded-full bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60"
           >
             {loading ? 'Searching…' : 'Search'}
           </button>

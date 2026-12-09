@@ -187,7 +187,7 @@ export default function DueProcessIntakePage() {
           <button
             type="submit"
             disabled={status === 'sending' || !consent}
-            className="w-full rounded bg-forest px-6 py-3 font-semibold text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-50"
+            className="w-full btn rounded-full bg-forest px-6 py-3 font-semibold text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-50"
           >
             {status === 'sending' ? 'Submitting…' : 'Send for initial review'}
           </button>

@@ -17,7 +17,7 @@ export default function StoriesPage() {
               Families share these remembrances to honor their loved ones and keep their memories alive. Every story is published with consent.
             </p>
           </div>
-          <Link href="/share-story" className="rounded bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-forest-light">Share a remembrance</Link>
+          <Link href="/share-story" className="btn rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-forest-light">Share a remembrance</Link>
         </header>
         <StoriesGrid stories={siteConfig.stories || []} />
       </main>

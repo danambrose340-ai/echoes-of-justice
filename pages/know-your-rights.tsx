@@ -40,13 +40,13 @@ export default function KnowYourRightsPage() {
             <PrintButton />
             <Link
               href="/family-separation"
-              className="no-print inline-flex items-center rounded border border-gray-700 px-5 py-3 text-sm font-semibold uppercase tracking-wider text-gray-300 transition hover:border-white hover:text-white"
+              className="no-print inline-flex items-center btn rounded-full border border-gray-700 px-5 py-3 text-sm font-semibold uppercase tracking-wider text-gray-300 transition hover:border-white hover:text-white"
             >
               Read the full research
             </Link>
             <Link
               href="/due-process-intake"
-              className="no-print inline-flex items-center rounded border border-gray-700 px-5 py-3 text-sm font-semibold uppercase tracking-wider text-gray-300 transition hover:border-white hover:text-white"
+              className="no-print inline-flex items-center btn rounded-full border border-gray-700 px-5 py-3 text-sm font-semibold uppercase tracking-wider text-gray-300 transition hover:border-white hover:text-white"
             >
               Ask us to document a case
             </Link>

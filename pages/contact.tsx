@@ -98,7 +98,7 @@ export default function ContactPage() {
                   placeholder="Your message..."
                 />
               </div>
-              <button type="submit" disabled={status === 'sending'} className="w-full rounded-lg bg-forest py-3 font-semibold text-white transition-colors hover:bg-forest-light disabled:opacity-60">
+              <button type="submit" disabled={status === 'sending'} className="w-full btn rounded-full bg-forest py-3 font-semibold text-white transition-colors hover:bg-forest-light disabled:opacity-60">
                 {status === 'sending' ? 'Sending…' : 'Send Message'}
               </button>
               {status === 'sent' && <p role="status" className="rounded bg-emerald-900/30 p-3 text-sm text-emerald-300">Your message was sent. We will be in touch.</p>}

@@ -87,16 +87,16 @@ export default function JusticePage() {
             the badges in context.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
-            <Link href="/cases" className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light">
+            <Link href="/cases" className="btn rounded-full bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light">
               Browse Cases
             </Link>
-            <Link href="/missing" className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
+            <Link href="/missing" className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
               Missing Persons
             </Link>
-            <Link href="/stories" className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
+            <Link href="/stories" className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
               Victim Stories
             </Link>
-            <Link href="/family-separation" className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
+            <Link href="/family-separation" className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">
               Family Separation &amp; Due Process
             </Link>
           </div>

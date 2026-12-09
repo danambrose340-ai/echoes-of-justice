@@ -299,13 +299,13 @@ export default function FamilySeparationPage() {
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               href="/know-your-rights"
-              className="rounded border border-gray-600 px-5 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
+              className="btn rounded-full border border-gray-600 px-5 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
             >
               Print the one-pager
             </Link>
             <Link
               href="/due-process-intake"
-              className="rounded border border-gray-600 px-5 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
+              className="btn rounded-full border border-gray-600 px-5 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
             >
               Ask us to document a case
             </Link>
@@ -450,25 +450,25 @@ export default function FamilySeparationPage() {
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
               href="/due-process-intake"
-              className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light"
+              className="btn rounded-full bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light"
             >
               Start a case intake
             </Link>
             <Link
               href="/share-story"
-              className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
+              className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
             >
               Share your story
             </Link>
             <Link
               href="/contact"
-              className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
+              className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
             >
               Contact us
             </Link>
             <Link
               href="/justice"
-              className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
+              className="btn rounded-full border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white"
             >
               How we verify
             </Link>

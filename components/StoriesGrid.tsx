@@ -12,7 +12,7 @@ export default function StoriesGrid({ stories }: { stories: Story[] }) {
           and you want their story told here in your own words, contact us. We publish only with the
           family&rsquo;s written permission, and you can ask us to change or remove it at any time.
         </p>
-        <Link href="/share-story" className="mt-5 inline-block rounded bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-forest-light">
+        <Link href="/share-story" className="mt-5 inline-block btn rounded-full bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-forest-light">
           Share your family&rsquo;s story
         </Link>
       </div>
