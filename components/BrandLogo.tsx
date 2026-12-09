@@ -249,48 +249,64 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
   };
 }
 
+// The Front Range as it looks from Colorado Springs, facing west: Cheyenne Mountain low on
+// the left, Almagre and then the broad snow-covered dome of Pikes Peak in the middle with
+// Cameron Cone in front of it, and the long flat Rampart Range running off to the right.
+// Blue with distance, the way the range reads from town.
 function Mountains() {
+  const fade = 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)';
   return (
     <svg
-      viewBox="0 0 1000 560"
+      viewBox="0 0 1000 620"
       preserveAspectRatio="none"
       className="absolute inset-0 h-full w-full"
-      style={{
-        maskImage: 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)',
-        WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)',
-      }}
+      style={{ maskImage: fade, WebkitMaskImage: fade }}
       aria-hidden="true"
     >
       <defs>
-        <radialGradient id="tnco-glow" cx="50%" cy="34%" r="55%">
-          <stop offset="0" stopColor="#C9A227" stopOpacity="0.26" />
+        <radialGradient id="tnco-glow" cx="52%" cy="30%" r="55%">
+          <stop offset="0" stopColor="#C9A227" stopOpacity="0.24" />
           <stop offset="1" stopColor="#C9A227" stopOpacity="0" />
         </radialGradient>
         <linearGradient id="tnco-far" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#23503A" />
-          <stop offset="0.6" stopColor="#0A1710" />
+          <stop offset="0.1" stopColor="#6C8FBA" />
+          <stop offset="0.5" stopColor="#35557F" />
+          <stop offset="0.8" stopColor="#152A45" />
+        </linearGradient>
+        <linearGradient id="tnco-snow" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="66" y2="152">
+          <stop offset="0" stopColor="#FFFFFF" stopOpacity="0.95" />
+          <stop offset="0.45" stopColor="#FFFFFF" stopOpacity="0.7" />
+          <stop offset="1" stopColor="#FFFFFF" stopOpacity="0" />
+        </linearGradient>
+        <linearGradient id="tnco-mid" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0.32" stopColor="#2B4A72" />
+          <stop offset="0.75" stopColor="#0F1F35" />
         </linearGradient>
         <linearGradient id="tnco-near" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0.35" stopColor="#0D2216" />
+          <stop offset="0.55" stopColor="#10223A" />
           <stop offset="1" stopColor="#000000" />
         </linearGradient>
       </defs>
-      <rect width="1000" height="560" fill="url(#tnco-glow)" />
+      <rect width="1000" height="620" fill="url(#tnco-glow)" />
+      {/* Pikes Peak massif, Almagre to its left, Rampart Range to its right */}
       <path
-        d="M0 560V300l60-50 50 30 60-90 45 50 45-90 40 50 50-90 50 70 40-40 60-80 55 90 45-30 50 70 50-90 60 100 50-40 50 70 50-50 50 70 40-30v340z"
+        d="M0 620V236l40-6 38-9 34-4 30-10 34-6 30-14 26-6 28-16 24-4 22-10 20 2 18 8 16 12 14-4 16-18 18-14 16-22 18-12 16-20 20-10 18-6 22 1 20 6 18 10 16 14 20 8 18 14 22 10 20 16 24 8 22 14 26 8 26 12 30 4 28 8 34 2 36 4 40-2 36 4H1000V620z"
         fill="url(#tnco-far)"
-        stroke="#C9A227"
-        strokeOpacity="0.55"
-        strokeWidth="2"
-        strokeLinejoin="round"
       />
+      {/* Snow above treeline on Pikes Peak, thinning out downhill */}
       <path
-        d="M500 60l28 46-14-8-11 18-13-16-14 10zM350 110l22 31-12-7-9 16-10-14-11 10zM700 100l24 40-13-8-10 18-11-16-10 2zM260 150l20 25-11-5-8 14-9-12-7 8zM810 160l12 17-10-4-7 9-10-10zM170 190l14 16-9-3-6 9-8-8-7 7z"
-        fill="#FFFFFF"
-        fillOpacity="0.92"
+        d="M436 139l14-18 16-20 20-10 18-6 22 1 20 6 18 10 16 14 20 8 18 14 22 10 14 11-18 4-14-9-10 16-16-18-12 22-16-26-12 24-16-28-12 26-16-22-12 24-16-16-12 18-14-10-10 12z"
+        fill="url(#tnco-snow)"
       />
+      {/* Front-range foothills: Cheyenne Mountain (left) and Cameron Cone (centre) */}
       <path
-        d="M0 560V380l80-50 60 30 80-70 70 60 90-80 70 70 90-90 80 80 80-50 80 70 80-50 70 60 70-40v240z"
+        d="M0 620V300l36-18 40-26 36-20 30-10 36-4 34 4 28 14 30 18 30 10 28-8 30-20 26-22 22-6 20 14 24 20 30 12 34 4 30-12 30-10 28 6 30 12 36 8 40-6 44 4 46 8 44-2 40 6H1000V620z"
+        fill="url(#tnco-mid)"
+        transform="translate(0 -28)"
+      />
+      {/* Low hills at the edge of town */}
+      <path
+        d="M0 620V372l70-22 80 10 90-24 90 18 100-26 90 20 100-16 90 22 90-18 100 16 100-14H1000V620z"
         fill="url(#tnco-near)"
       />
     </svg>
@@ -401,7 +417,7 @@ export default function BrandLogo({ className = '' }: Props) {
   const viewWidth = aspect * 100;
 
   return (
-    <div className={`relative aspect-[1000/560] ${className}`} role="img" aria-label={NAME}>
+    <div className={`relative aspect-[1000/620] ${className}`} role="img" aria-label={NAME}>
       <Mountains />
       <div
         ref={boxRef}
