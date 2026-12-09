@@ -254,21 +254,19 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
 // two are alike: each has its own height, width, lean and snow cap. The tallest is in the
 // middle and in front.
 function Mountains() {
-  const fade = 'linear-gradient(90deg, transparent, rgba(0,0,0,0.78) 9%, #000 20%, #000 80%, rgba(0,0,0,0.78) 91%, transparent)';
+  // No backdrop: the peaks fade out to the sides and downward, straight onto the page.
+  const fade =
+    'linear-gradient(90deg, transparent, rgba(0,0,0,0.78) 9%, #000 20%, #000 80%, rgba(0,0,0,0.78) 91%, transparent), linear-gradient(180deg, #000 0, #000 52%, transparent 86%)';
   const ridge = { stroke: '#C9A227', strokeOpacity: 0.5, strokeWidth: 2, strokeLinejoin: 'round' as const };
   return (
     <svg
       viewBox="0 0 1000 760"
       preserveAspectRatio="none"
       className="absolute inset-0 h-full w-full"
-      style={{ maskImage: fade, WebkitMaskImage: fade }}
+      style={{ maskImage: fade, WebkitMaskImage: fade, maskComposite: 'intersect', WebkitMaskComposite: 'source-in' }}
       aria-hidden="true"
     >
       <defs>
-        <radialGradient id="tnco-glow" cx="50%" cy="30%" r="55%">
-          <stop offset="0" stopColor="#C9A227" stopOpacity="0.24" />
-          <stop offset="1" stopColor="#C9A227" stopOpacity="0" />
-        </radialGradient>
         <linearGradient id="tnco-side" x1="0" x2="0" y1="0" y2="1">
           <stop offset="0" stopColor="#7C9CC4" />
           <stop offset="0.3" stopColor="#3D5F8B" />
@@ -279,13 +277,7 @@ function Mountains() {
           <stop offset="0.32" stopColor="#2F4F7C" />
           <stop offset="0.62" stopColor="#0E1E34" />
         </linearGradient>
-        <linearGradient id="tnco-base" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0" stopColor="#0E1E34" stopOpacity="0" />
-          <stop offset="0.45" stopColor="#0A1628" />
-          <stop offset="1" stopColor="#000000" />
-        </linearGradient>
       </defs>
-      <rect width="1000" height="760" fill="url(#tnco-glow)" />
       {/* Left peak: the lowest and broadest, long gentle slope on its left. Behind. */}
       <path d="M-925 760L215 190 975 760z" fill="url(#tnco-side)" {...ridge} />
       {/* Right peak: mid height, steeper on its right. Behind. */}
@@ -298,8 +290,6 @@ function Mountains() {
         fill="#FFFFFF"
         fillOpacity="0.93"
       />
-      {/* Ground: fades the feet of the mountains into the black page */}
-      <rect y="430" width="1000" height="330" fill="url(#tnco-base)" />
     </svg>
   );
 }

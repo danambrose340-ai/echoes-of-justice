@@ -148,8 +148,9 @@ textarea:focus-visible {
 
 /* ---------------------------------------------------------------------------
    Buttons. Every button and button-style link (class "btn") is an oval. While
-   the cursor is on one, a green metallic ring flows around it and gold paint
-   specks appear on it around the cursor.
+   the cursor is on one, green liquid metal flows around it and gold paint is
+   thrown at it. components/ButtonEffects.tsx adds the metal ring and the paint;
+   the rules here style them, and provide a CSS ring where WebGL is missing.
    --------------------------------------------------------------------------- */
 @property --ring-angle {
   syntax: '<angle>';
@@ -161,9 +162,28 @@ textarea:focus-visible {
   to { --ring-angle: 360deg; }
 }
 
-@keyframes paint-splat {
-  from { opacity: 0; transform: scale(0.82); }
-  to { opacity: 1; transform: scale(1); }
+/* A speck flies in from above and to one side, hits, and settles. */
+@keyframes paint-hit {
+  0% {
+    opacity: 0;
+    filter: blur(1.2px);
+    transform: translate(calc(-50% + var(--fx)), calc(-50% + var(--fy))) scale(2.8) rotate(var(--rot));
+  }
+  70% {
+    opacity: 1;
+    filter: none;
+    transform: translate(-50%, -50%) scale(1.3) rotate(var(--rot));
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(var(--rot));
+  }
+}
+
+@keyframes paint-drip {
+  from { opacity: 0; transform: translateX(-50%) scaleY(0); }
+  20% { opacity: 1; }
+  to { opacity: 1; transform: translateX(-50%) scaleY(1); }
 }
 
 :is(button, .btn) {
@@ -178,93 +198,104 @@ a.btn {
   justify-content: center;
 }
 
-/* The ring: bands of dark and bright green with white glints, turning around the oval. */
-:is(button, .btn)::before {
-  content: '';
+/* Shared shape of the ring: a 3px band just outside the button. */
+:is(button, .btn)::before,
+.metal-ring {
   position: absolute;
   inset: -4px;
   z-index: -1;
   padding: 3px;
   border-radius: inherit;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+}
+
+/* Liquid-metal ring (WebGL). The shader draws into the inner span. */
+.metal-ring {
+  overflow: hidden;
+  display: none;
+}
+
+.metal-live > .metal-ring {
+  display: block;
+}
+
+.metal-ring > span,
+.metal-ring canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+/* CSS ring, used until the liquid metal is running and wherever it cannot run. */
+:is(button, .btn)::before {
+  content: '';
   background: conic-gradient(
     from var(--ring-angle),
     #06180d, #1e5631, #58c486, #eafff2, #2a7343, #0a2414,
     #1e5631, #8ff0b6, #ffffff, #2f8a52, #0a2414, #3fa468, #06180d
   );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
   opacity: 0;
   transition: opacity 0.2s ease;
   animation: ring-flow 2.2s linear infinite paused;
-  pointer-events: none;
-}
-
-/* The specks: flecks of gold paint, shown in a patch around the cursor. */
-:is(button, .btn)::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background:
-    radial-gradient(circle at 33.1% 19.3%, #E3C565 0 0.8px, transparent 1.4px),
-    radial-gradient(circle at 80.8% 14.3%, #D9B544 0 0.8px, transparent 1.4px),
-    radial-gradient(circle at 22.6% 13.6%, #E3C565 0 2.4px, transparent 3.0px),
-    radial-gradient(circle at 25.1% 54.5%, #D9B544 0 0.8px, transparent 1.4px),
-    radial-gradient(circle at 13.9% 25.6%, #D9B544 0 0.8px, transparent 1.4px),
-    radial-gradient(circle at 58.2% 10.4%, #E3C565 0 1.3px, transparent 1.9px),
-    radial-gradient(circle at 55.4% 17.7%, #C9A227 0 2.4px, transparent 3.0px),
-    radial-gradient(circle at 53.9% 56.2%, #E3C565 0 1px, transparent 1.6px),
-    radial-gradient(circle at 57.8% 62.2%, #E3C565 0 2px, transparent 2.6px),
-    radial-gradient(circle at 54.6% 11.5%, #D9B544 0 0.8px, transparent 1.4px),
-    radial-gradient(circle at 21.8% 65.9%, #F1DC8A 0 2.4px, transparent 3.0px),
-    radial-gradient(circle at 46.7% 87.3%, #F1DC8A 0 2px, transparent 2.6px),
-    radial-gradient(circle at 25.8% 21.8%, #E3C565 0 1.3px, transparent 1.9px),
-    radial-gradient(circle at 57.1% 52.2%, #A8841C 0 2px, transparent 2.6px),
-    radial-gradient(circle at 29.6% 92.3%, #D9B544 0 1px, transparent 1.6px),
-    radial-gradient(circle at 42.1% 72.6%, #A8841C 0 1px, transparent 1.6px),
-    radial-gradient(circle at 42.5% 90.7%, #D9B544 0 1px, transparent 1.6px),
-    radial-gradient(circle at 57.0% 83.0%, #F1DC8A 0 2px, transparent 2.6px),
-    radial-gradient(circle at 68.7% 58.3%, #E3C565 0 3px, transparent 3.6px),
-    radial-gradient(circle at 82.6% 89.1%, #E3C565 0 3px, transparent 3.6px),
-    radial-gradient(circle at 7.8% 67.7%, #F1DC8A 0 3px, transparent 3.6px),
-    radial-gradient(circle at 70.8% 84.1%, #E3C565 0 2px, transparent 2.6px),
-    radial-gradient(circle at 92.3% 37.3%, #A8841C 0 1px, transparent 1.6px),
-    radial-gradient(circle at 7.7% 73.6%, #C9A227 0 1px, transparent 1.6px),
-    radial-gradient(circle at 40.2% 86.7%, #E3C565 0 3px, transparent 3.6px),
-    radial-gradient(circle at 18.0% 41.3%, #C9A227 0 1.6px, transparent 2.2px),
-    radial-gradient(circle at 80.7% 82.0%, #A8841C 0 1.6px, transparent 2.2px),
-    radial-gradient(circle at 96.7% 66.1%, #C9A227 0 2.4px, transparent 3.0px),
-    radial-gradient(circle at 16.5% 21.5%, #C9A227 0 1.3px, transparent 1.9px),
-    radial-gradient(circle at 3.2% 79.1%, #F1DC8A 0 1px, transparent 1.6px);
-  -webkit-mask-image: radial-gradient(circle at var(--paint-x, 50%) var(--paint-y, 50%), #000 0 2.25rem, transparent 4.75rem);
-  mask-image: radial-gradient(circle at var(--paint-x, 50%) var(--paint-y, 50%), #000 0 2.25rem, transparent 4.75rem);
-  opacity: 0;
-  pointer-events: none;
 }
 
 :is(button, .btn):is(:hover, :focus-visible):not(:disabled) {
   box-shadow: 0 0 16px rgba(42, 115, 67, 0.55);
 }
 
-:is(button, .btn):is(:hover, :focus-visible):not(:disabled)::before {
+:is(button, .btn):is(:hover, :focus-visible):not(:disabled, .metal-live)::before {
   opacity: 1;
   animation-play-state: running;
 }
 
-:is(button, .btn):is(:hover, :focus-visible):not(:disabled)::after {
-  animation: paint-splat 0.22s ease-out both;
+/* Thrown gold paint. It sits under the label, so the name stays readable. */
+.paint-layer {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: inherit;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.paint-speck,
+.paint-drip {
+  position: absolute;
+  background: radial-gradient(circle at 35% 30%, #fff3b8 0, #e8c650 28%, #c9a227 62%, #8e6e12 100%);
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.45);
+}
+
+.paint-speck {
+  animation: paint-hit 0.17s cubic-bezier(0.5, 0, 1, 0.6) both;
+}
+
+.paint-drip {
+  border-radius: 0 0 999px 999px;
+  background: linear-gradient(#c9a227, #e8c650);
+  transform-origin: top center;
+  animation: paint-drip 0.75s 0.12s ease-out both;
+}
+
+.paint-live {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
 }
 
 @media (prefers-reduced-motion: reduce) {
   :is(button, .btn)::before { animation: none; }
-  :is(button, .btn):is(:hover, :focus-visible):not(:disabled)::after { animation: none; opacity: 1; }
+  .paint-speck { animation: none; transform: translate(-50%, -50%) rotate(var(--rot)); }
+  .paint-drip { animation: none; transform: translateX(-50%); }
 }
 
 @media print {
   :is(button, .btn)::before,
-  :is(button, .btn)::after { display: none; }
+  .metal-ring,
+  .paint-layer { display: none; }
 }
 
 /* Reduced motion support */

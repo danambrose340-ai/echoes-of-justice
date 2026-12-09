@@ -1,23 +1,27 @@
 import Link from 'next/link';
-import BrandLogo from '@/components/BrandLogo';
+import { Playfair_Display } from 'next/font/google';
+
+// Heavy high-contrast display serif for the site name.
+const display = Playfair_Display({ weight: '900', subsets: ['latin'], display: 'swap' });
 
 export default function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-black text-white" aria-label="About Their Names Carry On">
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black" aria-hidden="true" />
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12 lg:py-28">
-        <BrandLogo className="w-full max-w-md justify-self-start lg:order-last lg:max-w-none" />
+      <div className="relative mx-auto max-w-7xl px-4 py-20 md:py-28">
         <div>
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
+        <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
           Their Stories. Their Truth. Their Echo.
         </p>
-        <h1 className="max-w-4xl font-serif text-4xl font-bold leading-tight md:text-6xl">
-          Some Stories Should Never Be Silenced.
+        <h1
+          className={`${display.className} max-w-5xl text-5xl uppercase leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl`}
+        >
+          Their Names <span className="block">Carry On</span>
         </h1>
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-300">
-          Their Names Carry On gives victims, families, and communities a voice beyond the
-          silence—advocating for remembrance, accountability, transparency, healing, and change.
+        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-gray-300">
+          We give victims, families, and communities a voice beyond the silence, standing for
+          remembrance, accountability, transparency, healing, and change.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
