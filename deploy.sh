@@ -1,5 +1,5 @@
 #!/bin/bash
-# Echoes of Justice - Deployment Script
+# Their Names Carry On - Deployment Script
 # Usage: ./deploy.sh [production|staging]
 #
 # Runs the checks, then lets the Netlify CLI build the Next.js app from
@@ -25,7 +25,7 @@ fi
 
 cd "$SCRIPT_DIR"
 
-echo "[INFO] Deploying Echoes of Justice to ${ENVIRONMENT}"
+echo "[INFO] Deploying Their Names Carry On to ${ENVIRONMENT}"
 
 echo "[INFO] Installing dependencies..."
 npm ci --no-audit

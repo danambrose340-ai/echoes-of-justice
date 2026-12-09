@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 const sections = [
   {
     title: 'This Site Is a Documentary Archive, Not a Legal Record',
-    body: 'Echoes of Justice documents publicly reported cases and personal accounts for advocacy and remembrance. Publication on this site is not evidence in any legal proceeding, is not a finding of liability, and does not constitute an accusation adjudicated by a court.',
+    body: 'Their Names Carry On documents publicly reported cases and personal accounts for advocacy and remembrance. Publication on this site is not evidence in any legal proceeding, is not a finding of liability, and does not constitute an accusation adjudicated by a court.',
   },
   {
     title: 'Verification Labels',
@@ -22,11 +22,11 @@ const sections = [
 
 export default function DisclaimerPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-3xl px-4 py-16">
         <header className="mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Legal</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Legal</p>
           <h1 className="mt-2 font-serif text-5xl font-bold">Disclaimer</h1>
           <p className="mt-4 max-w-2xl text-gray-400">
             Read this before relying on anything you find here.

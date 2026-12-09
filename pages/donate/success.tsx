@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 
 export default function DonateSuccessPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-2xl px-4 py-24 text-center">
         <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-900/40 text-emerald-400">

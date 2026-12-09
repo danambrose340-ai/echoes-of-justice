@@ -34,11 +34,11 @@ const sections = [
 
 export default function TermsPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-3xl px-4 py-16">
         <header className="mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Legal</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Legal</p>
           <h1 className="mt-2 font-serif text-5xl font-bold">Terms of Use</h1>
           <p className="mt-4 text-sm text-gray-500">Effective: January 2025 · Last reviewed: January 2025</p>
         </header>

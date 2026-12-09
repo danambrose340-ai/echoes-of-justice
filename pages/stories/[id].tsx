@@ -28,7 +28,7 @@ export default function StoryDetailPage({ story }: Props) {
   return (
     <>
       <Head>
-        <title>{story.name} – Remembrance | Echoes of Justice</title>
+        <title>{story.name} – Remembrance | Their Names Carry On</title>
         <meta name="description" content={story.quote} />
         <meta property="og:title" content={`${story.name} – Remembrance`} />
         <meta property="og:description" content={story.quote} />
@@ -91,7 +91,7 @@ export default function StoryDetailPage({ story }: Props) {
               </dl>
             )}
 
-            <blockquote className="border-l-4 border-deep-red pl-5 font-serif text-lg italic leading-relaxed text-gray-200">
+            <blockquote className="border-l-4 border-gold pl-5 font-serif text-lg italic leading-relaxed text-gray-200">
               &ldquo;{story.quote}&rdquo;
             </blockquote>
 
@@ -114,7 +114,7 @@ export default function StoryDetailPage({ story }: Props) {
             </p>
             <Link
               href="/contact"
-              className="mt-6 inline-flex items-center justify-center rounded bg-deep-red px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-800"
+              className="mt-6 inline-flex items-center justify-center rounded bg-forest px-6 py-3 text-sm font-semibold text-white transition hover:bg-forest-light"
             >
               Share Your Story
             </Link>

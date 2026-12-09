@@ -16,11 +16,11 @@ export default function MerchPage() {
   })).filter((section) => section.items.length > 0);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-7xl px-4 py-12">
         <header className="mb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Community Store</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Community Store</p>
           <h1 className="mt-2 font-serif text-4xl font-bold">Merchandise</h1>
           <p className="mt-3 max-w-2xl text-gray-400">
             {ORDERING_OPEN

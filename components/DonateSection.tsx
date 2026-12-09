@@ -22,7 +22,7 @@ export default function DonateSection() {
   return (
     <section id="donate" className="mx-auto max-w-3xl px-4 py-16" aria-labelledby="donate-heading">
       <div className="mb-10">
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Support the Mission</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Support the Mission</p>
         <h2 id="donate-heading" className="mt-2 font-serif text-3xl font-bold">Donate</h2>
         <p className="mt-3 max-w-2xl text-gray-300">
           Giving is optional and supports the mission: documenting cases, standing with families,
@@ -49,7 +49,7 @@ export default function DonateSection() {
               onClick={() => setAmount(preset)}
               className={`rounded border px-3 py-3 text-center transition ${
                 amount === preset
-                  ? 'border-deep-red bg-deep-red/10 text-white'
+                  ? 'border-gold bg-forest/10 text-white'
                   : 'border-gray-700 text-gray-300 hover:border-gray-500'
               }`}
               aria-pressed={amount === preset}
@@ -68,7 +68,7 @@ export default function DonateSection() {
           min={1}
           value={amount}
           onChange={(e) => setAmount(Math.max(1, parseInt(e.target.value) || 1))}
-          className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red"
+          className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold"
         />
 
         {hasMonthly && (
@@ -82,7 +82,7 @@ export default function DonateSection() {
                 aria-pressed={frequency === f}
                 className={`rounded border px-4 py-2 text-sm uppercase tracking-wider transition ${
                   frequency === f
-                    ? 'border-deep-red bg-deep-red/10 text-white'
+                    ? 'border-gold bg-forest/10 text-white'
                     : 'border-gray-700 text-gray-400 hover:border-gray-500'
                 }`}
               >
@@ -98,7 +98,7 @@ export default function DonateSection() {
 
         <button
           onClick={handleDonate}
-          className="mt-6 w-full rounded bg-deep-red px-6 py-3 font-semibold uppercase tracking-wider text-white transition hover:bg-red-800 disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.96]"
+          className="mt-6 w-full rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.96]"
         >
           {frequency === 'monthly' ? 'Give monthly' : `Donate $${amount}`}
         </button>
@@ -113,7 +113,7 @@ export default function DonateSection() {
           Before you give
         </h3>
         <p className="mt-2">
-          Echoes of Justice is a mission-driven community advocacy project. We are not a licensed or
+          Their Names Carry On is a mission-driven community advocacy project. We are not a licensed or
           registered nonprofit, and donations are not tax-deductible. We are still building the
           financial infrastructure to publish a full accounting of funds, so we are not making
           allocation promises — no percentage breakdown is available yet.

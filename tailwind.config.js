@@ -9,7 +9,8 @@ module.exports = {
       colors: {
         'justice-black': '#0A0A0A',
         'justice-charcoal': '#1A1A1A',
-        'deep-red': '#B30000',
+        forest: { DEFAULT: '#1E5631', light: '#2A7343', dark: '#143D22' },
+        gold: { DEFAULT: '#C9A227', light: '#E3C565', dark: '#A8841C' },
         'justice-gray': '#707076',
       },
       fontFamily: {

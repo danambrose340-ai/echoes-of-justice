@@ -15,11 +15,11 @@ const contacts = [
 
 export default function KnowYourRightsPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="print-doc mx-auto max-w-3xl px-4 py-12 sm:py-16">
         <header className="mb-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             Colorado · Printable one-pager
           </p>
           <h1 className="mt-2 font-serif text-4xl font-bold leading-tight sm:text-5xl">
@@ -33,8 +33,8 @@ export default function KnowYourRightsPage() {
             General information, not legal advice · Reviewed {policeRightsLastReviewed}
           </p>
           <nav className="no-print mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="On this page">
-            <a href="#police-heading" className="text-red-300 underline-offset-4 hover:underline">With police</a>
-            <a href="#steps-heading" className="text-red-300 underline-offset-4 hover:underline">With a caseworker</a>
+            <a href="#police-heading" className="text-gold-light underline-offset-4 hover:underline">With police</a>
+            <a href="#steps-heading" className="text-gold-light underline-offset-4 hover:underline">With a caseworker</a>
           </nav>
           <div className="mt-5 flex flex-wrap gap-3">
             <PrintButton />
@@ -66,7 +66,7 @@ export default function KnowYourRightsPage() {
               <li key={right.title} className="print-card rounded-lg border border-gray-800 bg-black/40 p-4">
                 <div className="flex gap-3">
                   <span
-                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-xs font-bold text-red-300"
+                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-xs font-bold text-gold-light"
                     aria-hidden="true"
                   >
                     {index + 1}
@@ -109,7 +109,7 @@ export default function KnowYourRightsPage() {
               <li key={right.title} className="print-card rounded-lg border border-gray-800 bg-black/40 p-4">
                 <div className="flex gap-3">
                   <span
-                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-xs font-bold text-red-300"
+                    className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-xs font-bold text-gold-light"
                     aria-hidden="true"
                   >
                     {index + 1}
@@ -136,7 +136,7 @@ export default function KnowYourRightsPage() {
                     <span className="text-sm font-semibold text-white">{contact.name}</span>
                     <span className="ml-2 text-xs text-gray-500">{contact.detail}</span>
                   </span>
-                  <a href={`tel:${contact.phone.replace(/[^0-9+]/g, '')}`} className="text-sm text-red-300 hover:text-white">
+                  <a href={`tel:${contact.phone.replace(/[^0-9+]/g, '')}`} className="text-sm text-gold-light hover:text-white">
                     {contact.phone}
                   </a>
                 </li>

@@ -15,7 +15,7 @@ export default function CasesGrid({ cases }: { cases: Case[] }) {
     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {cases.map((caseItem) => (
         <article key={caseItem.id} className="brand-panel group flex h-full flex-col overflow-hidden rounded-2xl">
-          <div className="relative flex aspect-[16/9] items-end overflow-hidden border-b border-white/10 bg-[radial-gradient(ellipse_at_75%_0%,rgba(184,93,72,.22),transparent_48%),linear-gradient(145deg,#211d1b,#111113_65%)] p-5">
+          <div className="relative flex aspect-[16/9] items-end overflow-hidden border-b border-white/10 bg-[radial-gradient(ellipse_at_75%_0%,rgba(30,86,49,.38),transparent_48%),linear-gradient(145deg,#141d17,#111113_65%)] p-5">
             <span className="font-serif text-4xl font-bold tracking-wide text-white/15" aria-hidden="true">
               {caseItem.name.split(' ').slice(0, 2).map((part) => part[0]).join('')}
             </span>

@@ -60,11 +60,11 @@ function SourceLink({ id, prefix = 'Source' }: { id: string; prefix?: string }) 
 
 export default function FamilySeparationPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-5xl px-4 py-16">
         <header className="mb-10 max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             Family Separation &amp; Due Process
           </p>
           <h1 className="mt-3 font-serif text-4xl font-bold leading-tight sm:text-5xl">
@@ -100,7 +100,7 @@ export default function FamilySeparationPage() {
         <section id="the-numbers" className="scroll-mt-24" aria-labelledby="numbers-heading">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">The Record</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">The Record</p>
               <h2 id="numbers-heading" className="mt-2 font-serif text-3xl font-bold">
                 The Numbers Behind the Uproar
               </h2>
@@ -119,7 +119,7 @@ export default function FamilySeparationPage() {
                 key={stat.label}
                 className="flex flex-col rounded-lg border border-gray-800 bg-black/40 p-5"
               >
-                <p className="font-serif text-3xl font-bold text-red-300">{stat.value}</p>
+                <p className="font-serif text-3xl font-bold text-gold-light">{stat.value}</p>
                 <h3 className="mt-2 text-sm font-semibold uppercase tracking-wider text-white">
                   {stat.label}
                 </h3>
@@ -146,7 +146,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="the-law" className="mt-20 scroll-mt-24" aria-labelledby="law-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">The Standard</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">The Standard</p>
           <h2 id="law-heading" className="mt-2 font-serif text-3xl font-bold">
             What the Law Actually Requires
           </h2>
@@ -163,7 +163,7 @@ export default function FamilySeparationPage() {
                 key={`${milestone.year}-${milestone.title}`}
                 className="grid gap-3 rounded-lg border border-gray-800 bg-black/40 p-5 sm:grid-cols-[7rem_1fr]"
               >
-                <p className="font-serif text-lg font-bold text-red-300">{milestone.year}</p>
+                <p className="font-serif text-lg font-bold text-gold-light">{milestone.year}</p>
                 <div>
                   <h3 className="font-semibold text-white">{milestone.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-gray-400">{milestone.body}</p>
@@ -179,7 +179,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="where-it-breaks" className="mt-20 scroll-mt-24" aria-labelledby="breaks-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">The Gap</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">The Gap</p>
           <h2 id="breaks-heading" className="mt-2 font-serif text-3xl font-bold">
             Where the Process Breaks
           </h2>
@@ -213,7 +213,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="documented-cases" className="mt-20 scroll-mt-24" aria-labelledby="cases-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">On the Record</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">On the Record</p>
           <h2 id="cases-heading" className="mt-2 font-serif text-3xl font-bold">
             Documented Cases
           </h2>
@@ -252,7 +252,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="what-we-do-not-claim" className="mt-20 scroll-mt-24" aria-labelledby="claims-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">The Line</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">The Line</p>
           <h2 id="claims-heading" className="mt-2 font-serif text-3xl font-bold">
             What We Do Not Claim
           </h2>
@@ -287,7 +287,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="if-it-happens-to-you" className="mt-20 scroll-mt-24" aria-labelledby="rights-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Practical</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Practical</p>
           <h2 id="rights-heading" className="mt-2 font-serif text-3xl font-bold">
             If Child Protection Comes to Your Door
           </h2>
@@ -316,7 +316,7 @@ export default function FamilySeparationPage() {
               <li key={right.title} className="rounded-lg border border-gray-800 bg-black/40 p-5">
                 <div className="flex gap-4">
                   <span
-                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-sm font-bold text-red-300"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gray-700 font-serif text-sm font-bold text-gold-light"
                     aria-hidden="true"
                   >
                     {index + 1}
@@ -345,12 +345,12 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="reform" className="mt-20 scroll-mt-24" aria-labelledby="reform-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Our Position</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Our Position</p>
           <h2 id="reform-heading" className="mt-2 font-serif text-3xl font-bold">
             What Reform Looks Like
           </h2>
           <p className="mt-4 max-w-3xl text-gray-400">
-            These are Echoes of Justice’s recommendations, offered as advocacy rather than findings.
+            These are Their Names Carry On’s recommendations, offered as advocacy rather than findings.
             Each one is aimed at the gap between the hearing the Constitution promises and the
             removal that happens at 1 a.m.
           </p>
@@ -358,7 +358,7 @@ export default function FamilySeparationPage() {
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {reforms.map((reform) => (
               <article key={reform.title} className="rounded-lg border border-gray-800 bg-black/40 p-5">
-                <h3 className="font-serif text-lg font-bold text-red-300">{reform.title}</h3>
+                <h3 className="font-serif text-lg font-bold text-gold-light">{reform.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-400">{reform.body}</p>
               </article>
             ))}
@@ -366,7 +366,7 @@ export default function FamilySeparationPage() {
         </section>
 
         <section id="resources" className="mt-20 scroll-mt-24" aria-labelledby="resources-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Help</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Help</p>
           <h2 id="resources-heading" className="mt-2 font-serif text-3xl font-bold">
             Colorado Resources
           </h2>
@@ -379,7 +379,7 @@ export default function FamilySeparationPage() {
             {coloradoResources.map((resource) => (
               <article
                 key={resource.name}
-                className="flex flex-col rounded-lg border border-gray-800 bg-black/40 p-5 transition hover:border-deep-red"
+                className="flex flex-col rounded-lg border border-gray-800 bg-black/40 p-5 transition hover:border-gold"
               >
                 <h3 className="font-semibold text-white">{resource.name}</h3>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-gray-400">{resource.desc}</p>
@@ -387,7 +387,7 @@ export default function FamilySeparationPage() {
                   {resource.phone && (
                     <a
                       href={`tel:${resource.phone.replace(/[^0-9+]/g, '')}`}
-                      className="text-red-300 hover:text-white"
+                      className="text-gold-light hover:text-white"
                     >
                       {resource.phone}
                     </a>
@@ -450,7 +450,7 @@ export default function FamilySeparationPage() {
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
               href="/due-process-intake"
-              className="rounded bg-deep-red px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-red-800"
+              className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light"
             >
               Start a case intake
             </Link>

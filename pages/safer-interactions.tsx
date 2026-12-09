@@ -137,15 +137,15 @@ const sections = [
 
 export default function SaferInteractionsPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Head>
-        <title>Safer Police Interactions | Echoes of Justice</title>
+        <title>Safer Police Interactions | Their Names Carry On</title>
         <meta name="description" content="Practical, Colorado-focused information for safer police interactions, grounded in current statutes and official guidance. Not legal advice." />
       </Head>
       <Header />
       <main className="mx-auto max-w-5xl px-4 py-12 sm:py-16">
         <header className="mb-10 max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Colorado guide · Based on 2024 Colorado Revised Statutes</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Colorado guide · Based on 2024 Colorado Revised Statutes</p>
           <h1 className="mt-3 font-serif text-4xl font-bold leading-tight sm:text-5xl">Safer police interactions</h1>
           <p className="mt-5 text-lg leading-8 text-gray-300">
             A calm, practical reference for street encounters, traffic stops, and what to do afterward. No script can guarantee safety; circumstances, local rules, and individual needs differ.
@@ -169,10 +169,10 @@ export default function SaferInteractionsPage() {
           {sections.map((section) => (
             <section id={`section-${section.number}`} key={section.number} className="scroll-mt-24 rounded-xl border border-gray-800 bg-black/30 p-5 sm:p-7" aria-labelledby={`heading-${section.number}`}>
               <div className="flex items-baseline gap-4">
-                <span className="font-mono text-sm text-red-300" aria-hidden="true">{section.number}</span>
+                <span className="font-mono text-sm text-gold-light" aria-hidden="true">{section.number}</span>
                 <h2 id={`heading-${section.number}`} className="font-serif text-2xl font-bold">{section.title}</h2>
               </div>
-              <ul className="mt-5 space-y-4 pl-5 text-sm leading-7 text-gray-300 marker:text-red-400">
+              <ul className="mt-5 space-y-4 pl-5 text-sm leading-7 text-gray-300 marker:text-gold">
                 {section.points.map((point) => <li key={point}>{point}</li>)}
               </ul>
             </section>
@@ -180,7 +180,7 @@ export default function SaferInteractionsPage() {
         </div>
 
         <section id="sources" className="mt-14 scroll-mt-24" aria-labelledby="sources-heading">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Primary references</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Primary references</p>
           <h2 id="sources-heading" className="mt-2 font-serif text-3xl font-bold">Sources & limits</h2>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-gray-400">
             This guide prioritizes Colorado statutes, a Tenth Circuit decision, and government sources. The Colorado Public Law reproductions cite the Colorado General Assembly’s 2024 Revised Statutes PDFs; check the official text and any later amendments before relying on it. The law changes, and how it applies depends on facts and court decisions.
@@ -188,7 +188,7 @@ export default function SaferInteractionsPage() {
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">
             {sources.map((source) => (
               <li key={source.url} className="rounded-lg border border-gray-800 bg-black/30 p-4">
-                <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-red-200 underline decoration-red-900 underline-offset-4 hover:text-white">{source.label}<span className="sr-only"> (opens in a new tab)</span></a>
+                <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-gold-light underline decoration-gold/50 underline-offset-4 hover:text-white">{source.label}<span className="sr-only"> (opens in a new tab)</span></a>
                 <p className="mt-2 text-xs leading-5 text-gray-500">{source.note}</p>
               </li>
             ))}

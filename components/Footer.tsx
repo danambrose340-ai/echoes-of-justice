@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import WavingFlag from '@/components/WavingFlag';
 import { siteConfig } from '@/data/site-config';
 
 export default function Footer() {
@@ -9,10 +10,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link href="/" className="inline-flex items-center gap-2">
-              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-deep-red font-serif text-sm font-bold text-white">
-                EJ
-              </span>
-              <span className="text-sm font-semibold tracking-wide text-white">Echoes of Justice</span>
+              <WavingFlag decorative className="h-9 shrink-0" />
+              <span className="text-sm font-semibold tracking-wide text-white">Their Names Carry On</span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               Their Stories. Their Truth. Their Echo. A mission-driven community advocacy project
@@ -24,7 +23,7 @@ export default function Footer() {
                   key={link.platform}
                   href={link.url}
                   aria-label={link.label}
-                  className="flex h-10 w-10 items-center justify-center rounded border border-gray-700 text-sm text-gray-400 transition hover:border-deep-red hover:text-white"
+                  className="flex h-10 w-10 items-center justify-center rounded border border-gray-700 text-sm text-gray-400 transition hover:border-gold hover:text-white"
                 >
                   {link.platform.charAt(0)}
                 </a>
@@ -69,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-gray-800 pt-6 text-xs text-gray-500 sm:flex-row">
-          <span>© {year} Echoes of Justice. All rights reserved.</span>
+          <span>© {year} Their Names Carry On. All rights reserved.</span>
           <span>Colorado Springs · Community advocacy · Not a licensed nonprofit</span>
         </div>
       </div>

@@ -61,11 +61,11 @@ export default function SearchPage() {
   const isIdle = !rawQ && !ranRef.current;
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-5xl px-4 py-12">
         <header className="mb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Search</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Search</p>
           <h1 className="mt-2 font-serif text-4xl font-bold">Find a Case</h1>
           <p className="mt-3 max-w-2xl text-gray-400">
             Search across documented cases, missing persons, and family stories by name, location,
@@ -83,19 +83,19 @@ export default function SearchPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="e.g. Colorado, a name, or a case number"
-            className="flex-1 rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red"
+            className="flex-1 rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold"
             autoComplete="off"
           />
           <button
             type="submit"
             disabled={loading || !query.trim()}
-            className="rounded bg-deep-red px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-red-800 disabled:opacity-60"
+            className="rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60"
           >
             {loading ? 'Searching…' : 'Search'}
           </button>
         </form>
 
-        {error && <p className="mt-6 text-red-400">{error}</p>}
+        {error && <p className="mt-6 text-gold">{error}</p>}
 
         {isIdle && (
           <p className="mt-8 text-gray-500">
@@ -119,7 +119,7 @@ export default function SearchPage() {
                     <li key={item.id}>
                       <Link href={`/cases/${item.slug}`} className="group block rounded-lg border border-gray-800 bg-black/40 p-4 transition hover:border-gray-600">
                         <div className="flex items-center gap-3">
-                          <h3 className="font-serif text-lg font-bold group-hover:text-red-300">{item.name}</h3>
+                          <h3 className="font-serif text-lg font-bold group-hover:text-gold-light">{item.name}</h3>
                           <EditorialBadge type="unconfirmed" />
                         </div>
                         <p className="mt-1 text-sm text-gray-400">
@@ -141,7 +141,7 @@ export default function SearchPage() {
                   {results.missing.map((item) => (
                     <li key={item.id}>
                       <Link href={`/missing/${item.slug}`} className="group block rounded-lg border border-gray-800 bg-black/40 p-4 transition hover:border-gray-600">
-                        <h3 className="font-serif text-lg font-bold group-hover:text-red-300">{item.name}</h3>
+                        <h3 className="font-serif text-lg font-bold group-hover:text-gold-light">{item.name}</h3>
                         <p className="mt-1 text-sm text-gray-400">
                           Last seen {item.lastSeen} · {item.lastLocation}
                         </p>
@@ -161,7 +161,7 @@ export default function SearchPage() {
                   {results.stories.map((item) => (
                     <li key={item.id}>
                       <Link href={`/stories/${item.slug}`} className="group block rounded-lg border border-gray-800 bg-black/40 p-4 transition hover:border-gray-600">
-                        <h3 className="font-serif text-lg font-bold group-hover:text-red-300">{item.name}</h3>
+                        <h3 className="font-serif text-lg font-bold group-hover:text-gold-light">{item.name}</h3>
                         <p className="mt-1 text-sm italic text-gray-400">{item.quote}</p>
                       </Link>
                     </li>

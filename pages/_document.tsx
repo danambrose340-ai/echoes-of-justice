@@ -4,7 +4,7 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-        <link rel="icon" type="image/svg+xml" href="/images/brand/echoes-of-justice-mark.svg" />
+        <link rel="icon" type="image/svg+xml" href="/images/brand/their-names-carry-on-mark.svg" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <script
           type="application/ld+json"
@@ -12,11 +12,11 @@ export default function Document() {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: 'Echoes of Justice',
+              name: 'Their Names Carry On',
               url: 'https://echoesofjustice.org',
-              logo: 'https://echoesofjustice.org/images/brand/echoes-of-justice-logo.svg',
+              logo: 'https://echoesofjustice.org/images/brand/their-names-carry-on-logo.svg',
               description:
-                'Born from loss and driven by truth, Echoes of Justice stands for remembrance, accountability, healing, and change.',
+                'Born from loss and driven by truth, Their Names Carry On stands for remembrance, accountability, healing, and change.',
               areaServed: 'US-CO',
             }),
           }}

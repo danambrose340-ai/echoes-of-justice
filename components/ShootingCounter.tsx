@@ -72,7 +72,7 @@ export default function ShootingCounter() {
               return (
                 <li
                   key={figure.label}
-                  className={`flex flex-col rounded-2xl border bg-slate-950 p-6 text-center ${
+                  className={`flex flex-col rounded-2xl border bg-black p-6 text-center ${
                     red ? 'border-red-900/60' : 'border-blue-900/60'
                   }`}
                 >

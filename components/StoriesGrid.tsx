@@ -12,7 +12,7 @@ export default function StoriesGrid({ stories }: { stories: Story[] }) {
           and you want their story told here in your own words, contact us. We publish only with the
           family&rsquo;s written permission, and you can ask us to change or remove it at any time.
         </p>
-        <Link href="/share-story" className="mt-5 inline-block rounded bg-deep-red px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-800">
+        <Link href="/share-story" className="mt-5 inline-block rounded bg-forest px-5 py-3 text-sm font-semibold text-white transition hover:bg-forest-light">
           Share your family&rsquo;s story
         </Link>
       </div>
@@ -23,7 +23,7 @@ export default function StoriesGrid({ stories }: { stories: Story[] }) {
       {stories.map((story) => (
         <article
           key={story.id}
-          className="group relative overflow-hidden rounded-lg border border-gray-800 bg-justice-charcoal p-6 transition hover:border-deep-red"
+          className="group relative overflow-hidden rounded-lg border border-gray-800 bg-justice-charcoal p-6 transition hover:border-gold"
         >
           <Link href={`/stories/${story.id}`} className="flex h-full flex-col">
             <div className="mb-4 flex items-center gap-4">
@@ -41,7 +41,7 @@ export default function StoriesGrid({ stories }: { stories: Story[] }) {
                 <p className="text-xs text-gray-500">{story.sub}</p>
               </div>
             </div>
-            <blockquote className="flex-1 border-l-4 border-deep-red pl-4 text-sm italic leading-relaxed text-gray-300">
+            <blockquote className="flex-1 border-l-4 border-gold pl-4 text-sm italic leading-relaxed text-gray-300">
               {story.quote}
             </blockquote>
             <p className="mt-4 text-[11px] uppercase tracking-widest text-gray-500">{story.foot}</p>

@@ -10,7 +10,7 @@ const formatDate = (iso: string) =>
 
 export default function CasesPage() {
   return (
-    <div className="min-h-screen bg-slate-900 text-white">
+    <div className="min-h-screen bg-neutral-900 text-white">
       <Header />
       <main className="container mx-auto px-4 py-8">
         <h1 className="text-4xl font-bold mb-8">Cases</h1>
@@ -43,14 +43,14 @@ export default function CasesPage() {
                   </p>
                 </div>
                 <div className="flex items-center gap-4 text-sm">
-                  <span className={shooting.outcome === 'killed' ? 'font-semibold text-red-400' : 'text-gray-300'}>
+                  <span className={shooting.outcome === 'killed' ? 'font-semibold text-gold' : 'text-gray-300'}>
                     {OUTCOME[shooting.outcome]}
                   </span>
                   <a
                     href={shooting.sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-red-400 hover:underline"
+                    className="font-semibold text-gold hover:underline"
                   >
                     Source
                   </a>

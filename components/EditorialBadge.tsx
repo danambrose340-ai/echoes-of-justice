@@ -77,7 +77,7 @@ export default function EditorialBadge({ type, children, className = '' }: Props
   }
 
   return (
-    <div className={`my-4 rounded border border-gray-800 bg-slate-900/60 p-4 ${style.border} ${className}`} role="note">
+    <div className={`my-4 rounded border border-gray-800 bg-neutral-900/60 p-4 ${style.border} ${className}`} role="note">
       <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-gray-300">
         <span aria-hidden="true">{style.icon}</span>
         <span>{style.label}</span>

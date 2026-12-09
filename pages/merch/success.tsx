@@ -4,7 +4,7 @@ import Link from 'next/link';
 
 export default function MerchSuccessPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-2xl px-4 py-24 text-center">
         <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-900/40 text-emerald-400">
@@ -20,7 +20,7 @@ export default function MerchSuccessPage() {
         <p className="mt-6 text-sm text-gray-500">
           A confirmation email will arrive once the payment is confirmed by Stripe. For support,
           contact us through the{" "}
-          <Link href="/contact" className="text-red-400 underline-offset-4 hover:underline">
+          <Link href="/contact" className="text-gold underline-offset-4 hover:underline">
             contact page
           </Link>
           .

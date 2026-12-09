@@ -19,12 +19,12 @@ const values = [
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-4xl px-4 py-16">
         <header className="mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Who We Are</p>
-          <h1 className="mt-2 font-serif text-5xl font-bold">About Echoes of Justice</h1>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Who We Are</p>
+          <h1 className="mt-2 font-serif text-5xl font-bold">About Their Names Carry On</h1>
         </header>
 
         <section className="space-y-4 text-lg leading-relaxed text-gray-300">
@@ -52,7 +52,7 @@ export default function AboutPage() {
             Our status
           </h2>
           <p className="mt-2">
-            Echoes of Justice is a mission-driven community advocacy project. It is not a licensed
+            Their Names Carry On is a mission-driven community advocacy project. It is not a licensed
             or registered nonprofit, donations are not tax-deductible, and we are still building the
             financial infrastructure to publish a full accounting of funds. Nothing on this site
             should be read as a claim of charitable registration or tax-exempt status.
@@ -79,7 +79,7 @@ export default function AboutPage() {
           <div className="grid gap-5 sm:grid-cols-2">
             {values.map((value) => (
               <div key={value.title} className="rounded-lg border border-gray-800 bg-black/40 p-5">
-                <h3 className="font-serif text-lg font-bold text-red-300">{value.title}</h3>
+                <h3 className="font-serif text-lg font-bold text-gold-light">{value.title}</h3>
                 <p className="mt-2 text-sm text-gray-400">{value.body}</p>
               </div>
             ))}
@@ -89,7 +89,7 @@ export default function AboutPage() {
         <section className="mt-16" aria-labelledby="transparency">
           <h2 id="transparency" className="mb-6 font-serif text-3xl font-bold">Transparency</h2>
           <p className="text-gray-400">
-            Echoes of Justice follows a documented editorial process. Corrections are issued openly;
+            Their Names Carry On follows a documented editorial process. Corrections are issued openly;
             material changes are noted on the relevant case page. We do not accept payment for
             coverage, and we keep any potential conflicts of interest disclosed on request.
           </p>

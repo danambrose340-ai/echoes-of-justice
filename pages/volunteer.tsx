@@ -35,11 +35,11 @@ export default function VolunteerPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-3xl px-4 py-16">
         <header className="mb-12 text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Get Involved</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Get Involved</p>
           <h1 className="mt-2 font-serif text-5xl font-bold">Volunteer</h1>
           <p className="mx-auto mt-4 max-w-2xl text-gray-400">
             Documenters, researchers, writers, designers, and organizers — lend your skills to the
@@ -52,12 +52,12 @@ export default function VolunteerPage() {
             <div>
               <label htmlFor="vol-name" className="block text-sm text-gray-300">Full name</label>
               <input id="vol-name" required value={form.name} onChange={(e) => update('name', e.target.value)}
-                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
             </div>
             <div>
               <label htmlFor="vol-email" className="block text-sm text-gray-300">Email</label>
               <input id="vol-email" type="email" required value={form.email} onChange={(e) => update('email', e.target.value)}
-                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
             </div>
           </div>
 
@@ -65,12 +65,12 @@ export default function VolunteerPage() {
             <div>
               <label htmlFor="vol-city" className="block text-sm text-gray-300">City / Region</label>
               <input id="vol-city" value={form.city} onChange={(e) => update('city', e.target.value)}
-                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
             </div>
             <div>
               <label htmlFor="vol-availability" className="block text-sm text-gray-300">Hours per week (approximate)</label>
               <input id="vol-availability" value={form.availability} onChange={(e) => update('availability', e.target.value)}
-                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+                className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
             </div>
           </div>
 
@@ -85,7 +85,7 @@ export default function VolunteerPage() {
                   aria-pressed={form.skills.includes(skill)}
                   className={`rounded border px-3 py-2 text-sm transition ${
                     form.skills.includes(skill)
-                      ? 'border-deep-red bg-deep-red/10 text-white'
+                      ? 'border-gold bg-forest/10 text-white'
                       : 'border-gray-700 text-gray-400 hover:border-gray-500'
                   }`}
                 >
@@ -98,16 +98,16 @@ export default function VolunteerPage() {
           <div>
             <label htmlFor="vol-refs" className="block text-sm text-gray-300">References (optional)</label>
             <textarea id="vol-refs" rows={2} value={form.references} onChange={(e) => update('references', e.target.value)}
-              className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+              className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
           </div>
           <div>
             <label htmlFor="vol-motivation" className="block text-sm text-gray-300">Why do you want to volunteer?</label>
             <textarea id="vol-motivation" rows={4} value={form.motivation} onChange={(e) => update('motivation', e.target.value)}
-              className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-deep-red" />
+              className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold" />
           </div>
 
           <button type="submit" disabled={status === 'sending'}
-            className="w-full rounded bg-deep-red px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-red-800 disabled:opacity-60">
+            className="w-full rounded bg-forest px-6 py-3 font-semibold uppercase tracking-wider transition hover:bg-forest-light disabled:opacity-60">
             {status === 'sending' ? 'Submitting…' : 'Submit Application'}
           </button>
           {status === 'sent' && (
@@ -116,7 +116,7 @@ export default function VolunteerPage() {
             </p>
           )}
           {status === 'error' && (
-            <p className="rounded bg-red-900/30 px-4 py-3 text-sm text-red-400">
+            <p className="rounded bg-red-900/30 px-4 py-3 text-sm text-red-300">
               We could not submit your application right now. Please try again shortly.
             </p>
           )}

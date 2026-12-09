@@ -1,26 +1,29 @@
 import Link from 'next/link';
+import WavingFlag from '@/components/WavingFlag';
 
 export default function HeroSection() {
   return (
-    <section className="relative overflow-hidden bg-black text-white" aria-label="About Echoes of Justice">
+    <section className="relative overflow-hidden bg-black text-white" aria-label="About Their Names Carry On">
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black" aria-hidden="true" />
 
-      <div className="relative mx-auto max-w-7xl px-4 py-24 md:py-32">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-red-400">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12 lg:py-28">
+        <WavingFlag className="w-full max-w-sm justify-self-start lg:order-last lg:max-w-none" />
+        <div>
+        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
           Their Stories. Their Truth. Their Echo.
         </p>
         <h1 className="max-w-4xl font-serif text-4xl font-bold leading-tight md:text-6xl">
           Some Stories Should Never Be Silenced.
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-gray-300">
-          Echoes of Justice gives victims, families, and communities a voice beyond the
+          Their Names Carry On gives victims, families, and communities a voice beyond the
           silence—advocating for remembrance, accountability, transparency, healing, and change.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/share-story"
-            className="rounded bg-deep-red px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-red-800 active:scale-[0.96]"
+            className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light active:scale-[0.96]"
           >
             Share Your Story
           </Link>
@@ -33,9 +36,10 @@ export default function HeroSection() {
         </div>
 
         <p className="mt-10 max-w-xl border-t border-gray-800 pt-6 text-sm leading-6 text-gray-400">
-          Echoes of Justice is a mission-driven community advocacy project. It is not a licensed or
+          Their Names Carry On is a mission-driven community advocacy project. It is not a licensed or
           registered nonprofit, and donations are not tax-deductible.
         </p>
+        </div>
       </div>
 
       <div className="relative border-t border-gray-800 bg-black/80">

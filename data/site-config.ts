@@ -2,9 +2,9 @@ import { SiteConfig } from '@/types';
 import { realMissingPersons } from '@/data/missing-persons';
 
 export const siteConfig: SiteConfig = {
-  title: 'Echoes of Justice',
+  title: 'Their Names Carry On',
   description:
-    'Echoes of Justice gives victims, families, and communities a voice beyond the silence — advocating for remembrance, accountability, transparency, healing, and change.',
+    'Their Names Carry On gives victims, families, and communities a voice beyond the silence — advocating for remembrance, accountability, transparency, healing, and change.',
   navItems: [
     { label: 'About', href: '/about' },
     { label: 'Cases', href: '/cases' },
@@ -215,8 +215,8 @@ export const siteConfig: SiteConfig = {
   faqs: [
     {
       id: 1,
-      question: 'Is Echoes of Justice a nonprofit?',
-      answer: 'No. Echoes of Justice is a mission-driven community advocacy project. It is not a licensed or registered nonprofit, and donations are not tax-deductible. If charitable status is important to you, please support an established organization instead.',
+      question: 'Is Their Names Carry On a nonprofit?',
+      answer: 'No. Their Names Carry On is a mission-driven community advocacy project. It is not a licensed or registered nonprofit, and donations are not tax-deductible. If charitable status is important to you, please support an established organization instead.',
     },
     {
       id: 2,
@@ -230,7 +230,7 @@ export const siteConfig: SiteConfig = {
     },
     {
       id: 4,
-      question: 'Does Echoes of Justice give legal advice?',
+      question: 'Does Their Names Carry On give legal advice?',
       answer: 'No. We provide general information and advocacy support, not legal advice. For legal guidance, consult a licensed attorney.',
     },
   ],

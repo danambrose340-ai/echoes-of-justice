@@ -58,7 +58,7 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
   return (
     <>
       <Head>
-        <title>{caseItem.name} | Echoes of Justice</title>
+        <title>{caseItem.name} | Their Names Carry On</title>
         <meta name="description" content={caseItem.summary} />
         <meta property="og:title" content={caseItem.name} />
         <meta property="og:description" content={caseItem.summary} />
@@ -84,12 +84,12 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
 
           <article>
             <div className="mb-8 flex flex-wrap items-center gap-3">
-              <span className="rounded-full bg-deep-red px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
+              <span className="rounded-full bg-forest px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
                 {caseItem.status}
               </span>
               <button
                 onClick={share}
-                className="inline-flex items-center gap-2 rounded border border-gray-700 px-4 py-2 text-sm text-gray-300 transition hover:border-deep-red hover:text-white"
+                className="inline-flex items-center gap-2 rounded border border-gray-700 px-4 py-2 text-sm text-gray-300 transition hover:border-gold hover:text-white"
               >
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <circle cx="18" cy="5" r="3" />
@@ -142,7 +142,7 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
                 <ol className="mt-4 space-y-4 border-l border-gray-700 pl-6">
                   {caseItem.timeline.map((event, index) => (
                     <li key={index} className="relative">
-                      <span className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-deep-red" aria-hidden="true" />
+                      <span className="absolute -left-[31px] top-1 h-3 w-3 rounded-full bg-forest" aria-hidden="true" />
                       <p className="text-sm font-semibold text-gray-300">{event.date}</p>
                       <p className="text-gray-400">{event.event}</p>
                     </li>
@@ -186,7 +186,7 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
               </section>
             )}
 
-            <p className="mt-8 border-l-2 border-deep-red pl-3 font-mono text-xs text-gray-500">
+            <p className="mt-8 border-l-2 border-gold pl-3 font-mono text-xs text-gray-500">
               {caseItem.meta}
             </p>
           </article>
@@ -199,9 +199,9 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
                   <Link
                     key={item.id}
                     href={`/cases/${item.id}`}
-                    className="group rounded-lg border border-gray-800 bg-justice-charcoal p-5 transition hover:border-deep-red"
+                    className="group rounded-lg border border-gray-800 bg-justice-charcoal p-5 transition hover:border-gold"
                   >
-                    <h3 className="font-semibold text-white group-hover:text-deep-red transition-colors">
+                    <h3 className="font-semibold text-white group-hover:text-gold transition-colors">
                       {item.name}
                     </h3>
                     <p className="mt-1 text-sm text-gray-500">

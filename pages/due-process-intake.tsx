@@ -35,11 +35,11 @@ export default function DueProcessIntakePage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-3xl px-4 py-12 sm:py-16">
         <header className="mb-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             Family Separation &amp; Due Process
           </p>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">Case intake</h1>
@@ -77,13 +77,13 @@ export default function DueProcessIntakePage() {
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="intake-name" className="block text-sm font-medium text-gray-200">
-                Your name <span className="text-red-400">*</span>
+                Your name <span className="text-gold">*</span>
               </label>
               <input id="intake-name" name="name" required maxLength={120} autoComplete="name" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-email" className="block text-sm font-medium text-gray-200">
-                Email <span className="text-red-400">*</span>
+                Email <span className="text-gold">*</span>
               </label>
               <input id="intake-email" name="email" type="email" required maxLength={254} autoComplete="email" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
             </div>
@@ -95,7 +95,7 @@ export default function DueProcessIntakePage() {
             </div>
             <div>
               <label htmlFor="intake-county" className="block text-sm font-medium text-gray-200">
-                Colorado county <span className="text-red-400">*</span>
+                Colorado county <span className="text-gold">*</span>
               </label>
               <input id="intake-county" name="county" required maxLength={80} placeholder="e.g. El Paso" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
             </div>
@@ -119,7 +119,7 @@ export default function DueProcessIntakePage() {
             </div>
             <div>
               <label htmlFor="intake-counsel" className="block text-sm font-medium text-gray-200">
-                Do you have a lawyer? <span className="text-red-400">*</span>
+                Do you have a lawyer? <span className="text-gold">*</span>
               </label>
               <select id="intake-counsel" name="has_counsel" required defaultValue="" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white">
                 <option value="" disabled>
@@ -134,7 +134,7 @@ export default function DueProcessIntakePage() {
 
           <div>
             <label htmlFor="intake-narrative" className="block text-sm font-medium text-gray-200">
-              What happened? <span className="text-red-400">*</span>
+              What happened? <span className="text-gold">*</span>
             </label>
             <textarea
               id="intake-narrative"
@@ -160,7 +160,7 @@ export default function DueProcessIntakePage() {
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               {DOCUMENT_OPTIONS.map((option) => (
                 <label key={option} className="flex items-start gap-2 text-sm text-gray-300">
-                  <input type="checkbox" name="documents" value={option} className="mt-1 h-4 w-4 accent-red-700" />
+                  <input type="checkbox" name="documents" value={option} className="mt-1 h-4 w-4 accent-forest" />
                   <span>{option}</span>
                 </label>
               ))}
@@ -175,11 +175,11 @@ export default function DueProcessIntakePage() {
               checked={consent}
               onChange={(event) => setConsent(event.target.checked)}
               required
-              className="mt-1 h-4 w-4 accent-red-700"
+              className="mt-1 h-4 w-4 accent-forest"
             />
             <span>
               I understand this is not legal advice, that submitting does not create an
-              attorney-client relationship, and that Echoes of Justice may contact me about this
+              attorney-client relationship, and that Their Names Carry On may contact me about this
               submission. I have not included information I am not authorized to share.
             </span>
           </label>
@@ -187,7 +187,7 @@ export default function DueProcessIntakePage() {
           <button
             type="submit"
             disabled={status === 'sending' || !consent}
-            className="w-full rounded bg-deep-red px-6 py-3 font-semibold text-white transition hover:bg-red-800 disabled:cursor-not-allowed disabled:opacity-50"
+            className="w-full rounded bg-forest px-6 py-3 font-semibold text-white transition hover:bg-forest-light disabled:cursor-not-allowed disabled:opacity-50"
           >
             {status === 'sending' ? 'Submitting…' : 'Send for initial review'}
           </button>

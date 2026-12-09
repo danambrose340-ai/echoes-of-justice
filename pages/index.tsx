@@ -13,7 +13,7 @@ export default function HomePage() {
   const featuredStories = (siteConfig.stories || []).slice(0, 2);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main>
         <HeroSection />
@@ -22,7 +22,7 @@ export default function HomePage() {
         <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="featured-cases">
           <div className="mb-8 flex items-end justify-between">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Documented</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Documented</p>
               <h2 id="featured-cases" className="mt-2 font-serif text-3xl font-bold">Featured Cases</h2>
             </div>
             <Link href="/cases" className="text-sm text-gray-300 hover:text-white">
@@ -36,7 +36,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-4">
             <div className="mb-8 flex items-end justify-between">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Remembered</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Remembered</p>
                 <h2 id="featured-stories" className="mt-2 font-serif text-3xl font-bold">Families Speak</h2>
                 <p className="mt-3 font-serif text-lg text-gray-300">Tell Their Story. Keep Their Memory Alive.</p>
               </div>

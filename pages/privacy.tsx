@@ -31,11 +31,11 @@ const sections = [
 
 export default function PrivacyPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-3xl px-4 py-16">
         <header className="mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Legal</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Legal</p>
           <h1 className="mt-2 font-serif text-5xl font-bold">Privacy Policy</h1>
           <p className="mt-4 text-sm text-gray-500">Effective: January 2025 · Last reviewed: January 2025</p>
         </header>
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
 
         <p className="mt-12 text-sm text-gray-500">
           Questions about this policy? Contact us through the{" "}
-          <Link href="/contact" className="text-red-400 underline-offset-4 hover:underline">contact page</Link>.
+          <Link href="/contact" className="text-gold underline-offset-4 hover:underline">contact page</Link>.
         </p>
       </main>
       <Footer />

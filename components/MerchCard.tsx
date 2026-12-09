@@ -43,7 +43,7 @@ function Availability({ offer, label }: { offer?: MerchOffer; label: string }) {
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Buy ${label} (opens our print partner's store in a new tab)`}
-        className="rounded bg-deep-red px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-red-800"
+        className="rounded bg-forest px-4 py-2 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-forest-light"
       >
         Buy
       </a>
@@ -73,7 +73,7 @@ function OptionGroup<T extends string>({ label, options, value, onChange }: Opti
               onClick={() => onChange(opt.value)}
               className={`min-h-[36px] rounded border px-3 text-sm font-semibold transition ${
                 selected
-                  ? 'border-deep-red bg-deep-red text-white'
+                  ? 'border-gold bg-forest text-white'
                   : 'border-gray-700 bg-black/30 text-gray-300 hover:border-gray-500 hover:text-white'
               }`}
             >

@@ -5,7 +5,8 @@
 :root {
   --black: #0a0a0a;
   --charcoal: #1a1a1a;
-  --deep-red: #b30000;
+  --forest: #1e5631;
+  --gold: #c9a227;
   --white: #ffffff;
   --text-muted: #a0a0a8;
   --border: #26262b;
@@ -48,7 +49,7 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--deep-red);
+  outline: 2px solid var(--gold);
   outline-offset: 2px;
 }
 
@@ -58,7 +59,7 @@ textarea:focus-visible {
   left: -9999px;
   top: 0;
   z-index: 100;
-  background: var(--deep-red);
+  background: var(--forest);
   color: white;
   padding: 0.75rem 1.25rem;
 }

@@ -1,9 +1,9 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import Image from 'next/image';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
+import WavingFlag from '@/components/WavingFlag';
 
 const NAV_ITEMS: Array<{ label: string; href: string; wideOnly?: boolean }> = [
   { label: 'About', href: '/about' },
@@ -42,19 +42,16 @@ export default function Header() {
         scrolled ? 'shadow-lg shadow-black/40' : ''
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3" aria-label="Primary">
-        <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="Echoes of Justice - Home">
-          <Image
-            src="/images/brand/echoes-of-justice-logo.svg"
-            alt="Echoes of Justice - Their Stories. Their Truth. Their Echo."
-            width={660}
-            height={180}
-            priority
-            className="h-9 w-auto"
-          />
+      <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-3" aria-label="Primary">
+        <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Their Names Carry On - Home">
+          <WavingFlag decorative className="h-11 shrink-0" />
+          <span className="font-serif text-[13px] font-bold uppercase leading-tight tracking-[0.14em] text-white">
+            Their Names
+            <span className="block border-t border-gold/70 pt-0.5 tracking-[0.3em]">Carry On</span>
+          </span>
         </Link>
 
-        <div className="hidden items-center gap-4 text-sm uppercase tracking-wider text-gray-300 xl:flex">
+        <div className="hidden items-center gap-3 whitespace-nowrap text-[13px] uppercase tracking-wider text-gray-300 xl:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
@@ -66,7 +63,7 @@ export default function Header() {
           ))}
           <Link
             href="/donate"
-            className="rounded bg-deep-red px-4 py-2 text-white transition hover:bg-red-800 active:scale-[0.96]"
+            className="rounded bg-forest px-4 py-2 text-white transition hover:bg-forest-light active:scale-[0.96]"
           >
             Donate
           </Link>
@@ -107,7 +104,7 @@ export default function Header() {
             ))}
             <Link
               href="/donate"
-              className="rounded bg-deep-red px-3 py-3 text-center text-sm uppercase tracking-wider text-white hover:bg-red-800"
+              className="rounded bg-forest px-3 py-3 text-center text-sm uppercase tracking-wider text-white hover:bg-forest-light"
             >
               Donate
             </Link>

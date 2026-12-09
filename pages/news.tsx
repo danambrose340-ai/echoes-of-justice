@@ -6,9 +6,9 @@ import { newsItems, newsLastChecked } from '@/data/news';
 
 export default function NewsPage() {
   return (
-    <div className="min-h-screen bg-slate-900 text-white">
+    <div className="min-h-screen bg-neutral-900 text-white">
       <Head>
-        <title>News &amp; Updates | Echoes of Justice</title>
+        <title>News &amp; Updates | Their Names Carry On</title>
         <meta
           name="description"
           content="Reporting on police accountability, court rulings, legislation and missing persons in Colorado, linked to the original sources."
@@ -17,7 +17,7 @@ export default function NewsPage() {
       <Header />
       <main className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
         <header className="mb-10">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Reported elsewhere</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Reported elsewhere</p>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">News &amp; Updates</h1>
           <p className="mt-4 max-w-3xl leading-7 text-gray-400">
             Reporting from Colorado news outlets and public agencies on police accountability, court
@@ -48,7 +48,7 @@ export default function NewsPage() {
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-red-400 hover:underline"
+                  className="text-gold hover:underline"
                 >
                   Read at {item.source} →
                 </a>

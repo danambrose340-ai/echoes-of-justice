@@ -40,11 +40,11 @@ const principles = [
 
 export default function JusticePage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-4xl px-4 py-16">
         <header className="mb-12">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Transparency</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Transparency</p>
           <h1 className="mt-2 font-serif text-5xl font-bold">What “Verified” Means Here</h1>
           <p className="mt-4 max-w-2xl text-lg text-gray-400">
             Journalistic integrity is the heart of this project. Every claim on this site carries a
@@ -73,7 +73,7 @@ export default function JusticePage() {
           <ul className="space-y-3">
             {principles.map((principle) => (
               <li key={principle} className="flex items-start gap-3 text-gray-300">
-                <span className="mt-1 text-deep-red" aria-hidden="true">■</span>
+                <span className="mt-1 text-gold" aria-hidden="true">■</span>
                 {principle}
               </li>
             ))}
@@ -87,7 +87,7 @@ export default function JusticePage() {
             the badges in context.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
-            <Link href="/cases" className="rounded bg-deep-red px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-red-800">
+            <Link href="/cases" className="rounded bg-forest px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:bg-forest-light">
               Browse Cases
             </Link>
             <Link href="/missing" className="rounded border border-gray-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider transition hover:border-white">

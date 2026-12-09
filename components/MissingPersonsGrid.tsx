@@ -16,7 +16,7 @@ export default function MissingPersonsGrid({ persons }: { persons: MissingPerson
     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {persons.map((person) => (
         <article key={person.id} className="brand-panel group overflow-hidden rounded-2xl">
-          <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden bg-gradient-to-br from-[#2b2120] via-[#171719] to-[#302921]">
+          <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden bg-gradient-to-br from-[#14241a] via-[#111113] to-[#1c2a1f]">
             {person.photo ? (
               <Image
                 src={person.photo}

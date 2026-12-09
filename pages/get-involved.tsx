@@ -51,9 +51,9 @@ const publicSteps = [
 
 export default function GetInvolvedPage() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Head>
-        <title>Get Involved | Echoes of Justice</title>
+        <title>Get Involved | Their Names Carry On</title>
         <meta
           name="description"
           content="Ways to stand with Colorado families: share a story, send a case, volunteer, pass on Know Your Rights, and speak up locally."
@@ -62,7 +62,7 @@ export default function GetInvolvedPage() {
       <Header />
       <main className="mx-auto max-w-5xl px-4 py-12 sm:py-16">
         <header className="mb-10 max-w-3xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-red-400">Get Involved</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">Get Involved</p>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">Stand with Colorado families</h1>
           <p className="mt-4 leading-7 text-gray-400">
             Change comes from people who refuse to look away. You do not need money or a title to
@@ -77,7 +77,7 @@ export default function GetInvolvedPage() {
               <p className="mt-2 flex-1 leading-7 text-gray-300">{way.body}</p>
               <Link
                 href={way.href}
-                className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-red-400 hover:underline"
+                className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-gold hover:underline"
               >
                 {way.action} <span aria-hidden="true">→</span>
               </Link>

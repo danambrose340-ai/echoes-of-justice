@@ -22,7 +22,7 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-900 text-white">
+    <div className="min-h-screen bg-neutral-900 text-white">
       <Header />
       <main className="container mx-auto px-4 py-8">
         <div className="max-w-2xl mx-auto">
@@ -39,7 +39,7 @@ export default function ContactPage() {
               If you would like your loved one remembered under Families Speak, send us their story.
               Nothing is published without your separate, explicit consent.
             </p>
-            <Link href="/share-story" className="mt-3 inline-block text-sm font-semibold text-red-400 underline underline-offset-4 hover:text-white">
+            <Link href="/share-story" className="mt-3 inline-block text-sm font-semibold text-gold underline underline-offset-4 hover:text-white">
               Share your family&rsquo;s story
             </Link>
           </div>
@@ -56,7 +56,7 @@ export default function ContactPage() {
                   required
                   maxLength={120}
                   autoComplete="name"
-                  className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 focus:border-deep-red"
+                  className="w-full rounded-lg border border-neutral-700 bg-neutral-800 px-4 py-3 focus:border-gold"
                   placeholder="Your name"
                 />
               </div>
@@ -69,13 +69,13 @@ export default function ContactPage() {
                   required
                   maxLength={254}
                   autoComplete="email"
-                  className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 focus:border-deep-red"
+                  className="w-full rounded-lg border border-neutral-700 bg-neutral-800 px-4 py-3 focus:border-gold"
                   placeholder="your@email.com"
                 />
               </div>
               <div>
                 <label htmlFor="contact-subject" className="mb-1 block text-gray-400">Subject</label>
-                <select id="contact-subject" name="subject" className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 focus:border-deep-red">
+                <select id="contact-subject" name="subject" className="w-full rounded-lg border border-neutral-700 bg-neutral-800 px-4 py-3 focus:border-gold">
                   <option>General Inquiry</option>
                   <option>Family Story</option>
                   <option>Case Submission</option>
@@ -94,11 +94,11 @@ export default function ContactPage() {
                   required
                   minLength={5}
                   maxLength={5000}
-                  className="w-full rounded-lg border border-slate-700 bg-slate-800 px-4 py-3 focus:border-deep-red"
+                  className="w-full rounded-lg border border-neutral-700 bg-neutral-800 px-4 py-3 focus:border-gold"
                   placeholder="Your message..."
                 />
               </div>
-              <button type="submit" disabled={status === 'sending'} className="w-full rounded-lg bg-deep-red py-3 font-semibold text-white transition-colors hover:bg-red-800 disabled:opacity-60">
+              <button type="submit" disabled={status === 'sending'} className="w-full rounded-lg bg-forest py-3 font-semibold text-white transition-colors hover:bg-forest-light disabled:opacity-60">
                 {status === 'sending' ? 'Sending…' : 'Send Message'}
               </button>
               {status === 'sent' && <p role="status" className="rounded bg-emerald-900/30 p-3 text-sm text-emerald-300">Your message was sent. We will be in touch.</p>}
