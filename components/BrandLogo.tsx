@@ -250,8 +250,9 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
 }
 
 // Illustrated Rocky Mountains: three broad snow-capped peaks, blue with distance. Each is a
-// wide, low triangle (the angle at the summit is obtuse, about 110 to 115 degrees), with
-// the tallest in the middle and in front.
+// wide, low triangle (the angle at the summit is obtuse, about 108 to 117 degrees), and no
+// two are alike: each has its own height, width, lean and snow cap. The tallest is in the
+// middle and in front.
 function Mountains() {
   const fade = 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)';
   const ridge = { stroke: '#C9A227', strokeOpacity: 0.5, strokeWidth: 2, strokeLinejoin: 'round' as const };
@@ -285,14 +286,15 @@ function Mountains() {
         </linearGradient>
       </defs>
       <rect width="1000" height="620" fill="url(#tnco-glow)" />
-      {/* Left and right peaks, behind */}
-      <path d="M-545 620L230 130 1005 620z" fill="url(#tnco-side)" {...ridge} />
-      <path d="M22 620L770 115 1518 620z" fill="url(#tnco-side)" {...ridge} />
-      {/* Centre peak, tallest and in front */}
-      <path d="M-295 620L500 70 1295 620z" fill="url(#tnco-centre)" {...ridge} />
-      {/* Snow caps */}
+      {/* Left peak: the lowest and broadest, long gentle slope on its left. Behind. */}
+      <path d="M-725 620L215 150 842 620z" fill="url(#tnco-side)" {...ridge} />
+      {/* Right peak: mid height, steeper on its right. Behind. */}
+      <path d="M6 620L800 128 1379 620z" fill="url(#tnco-side)" {...ridge} />
+      {/* Centre peak: tallest, in front, summit a little right of centre, steeper on its left. */}
+      <path d="M-195 620L520 62 1450 620z" fill="url(#tnco-centre)" {...ridge} />
+      {/* Snow caps, each a different shape */}
       <path
-        d="M500 70L545 101 522 94 500 108 478 94 455 101zM230 130L266 153 247 147 230 158 213 147 194 153zM770 115L808 141 788 135 770 147 752 135 732 141z"
+        d="M520 62L575 95 552 90 538 106 518 92 500 102 480 93zM215 150L243 171 228 168 214 180 196 170 165 175zM800 128L822 147 810 145 800 158 788 149 776 156 764 150z"
         fill="#FFFFFF"
         fillOpacity="0.93"
       />
