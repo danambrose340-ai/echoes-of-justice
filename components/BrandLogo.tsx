@@ -249,11 +249,12 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
   };
 }
 
-// Illustrated Rocky Mountains: sharp snow-capped peaks, blue with distance. The peaks are
-// spaced unevenly, with shoulders and saddles between them and a nearer range overlapping
-// in front, so the range reads like real terrain rather than an even row of triangles.
+// Illustrated Rocky Mountains: three broad snow-capped peaks, blue with distance. Each is a
+// wide, low triangle (the angle at the summit is obtuse, about 110 to 115 degrees), with
+// the tallest in the middle and in front.
 function Mountains() {
   const fade = 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)';
+  const ridge = { stroke: '#C9A227', strokeOpacity: 0.5, strokeWidth: 2, strokeLinejoin: 'round' as const };
   return (
     <svg
       viewBox="0 0 1000 620"
@@ -263,50 +264,40 @@ function Mountains() {
       aria-hidden="true"
     >
       <defs>
-        <radialGradient id="tnco-glow" cx="52%" cy="30%" r="55%">
+        <radialGradient id="tnco-glow" cx="50%" cy="30%" r="55%">
           <stop offset="0" stopColor="#C9A227" stopOpacity="0.24" />
           <stop offset="1" stopColor="#C9A227" stopOpacity="0" />
         </radialGradient>
-        <linearGradient id="tnco-far" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0.1" stopColor="#6C8FBA" />
-          <stop offset="0.5" stopColor="#35557F" />
-          <stop offset="0.8" stopColor="#152A45" />
+        <linearGradient id="tnco-side" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#7C9CC4" />
+          <stop offset="0.3" stopColor="#3D5F8B" />
+          <stop offset="0.6" stopColor="#13263F" />
         </linearGradient>
-        <linearGradient id="tnco-mid" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0.3" stopColor="#2B4A72" />
-          <stop offset="0.75" stopColor="#0F1F35" />
+        <linearGradient id="tnco-centre" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#6388B8" />
+          <stop offset="0.32" stopColor="#2F4F7C" />
+          <stop offset="0.62" stopColor="#0E1E34" />
         </linearGradient>
-        <linearGradient id="tnco-near" x1="0" x2="0" y1="0" y2="1">
-          <stop offset="0.55" stopColor="#10223A" />
+        <linearGradient id="tnco-base" x1="0" x2="0" y1="0" y2="1">
+          <stop offset="0" stopColor="#0E1E34" stopOpacity="0" />
+          <stop offset="0.45" stopColor="#0A1628" />
           <stop offset="1" stopColor="#000000" />
         </linearGradient>
       </defs>
       <rect width="1000" height="620" fill="url(#tnco-glow)" />
-      {/* Far range: five main peaks at uneven spacing and height */}
-      <path
-        d="M0 620V255L60 232 100 242 150 172 178 204 205 196 245 236 270 205 300 140 330 182 352 170 400 226 440 180 470 128 488 140 520 55 548 104 566 96 590 150 610 122 640 176 690 222 730 180 760 150 790 108 815 150 835 142 880 214 905 200 930 184 960 222 1000 236V620z"
-        fill="url(#tnco-far)"
-        stroke="#C9A227"
-        strokeOpacity="0.5"
-        strokeWidth="2"
-        strokeLinejoin="round"
-      />
+      {/* Left and right peaks, behind */}
+      <path d="M-545 620L230 130 1005 620z" fill="url(#tnco-side)" {...ridge} />
+      <path d="M22 620L770 115 1518 620z" fill="url(#tnco-side)" {...ridge} />
+      {/* Centre peak, tallest and in front */}
+      <path d="M-295 620L500 70 1295 620z" fill="url(#tnco-centre)" {...ridge} />
       {/* Snow caps */}
       <path
-        d="M520 55L542 94 532 88 524 104 514 90 507 91zM300 140L321 169 311 164 303 178 294 166 287 169zM790 108L807 137 798 131 791 145 782 133 772 133zM150 172L167 191 158 188 151 198 143 189 135 193zM610 122L620 141 613 137 608 146 603 138 598 139z"
+        d="M500 70L545 101 522 94 500 108 478 94 455 101zM230 130L266 153 247 147 230 158 213 147 194 153zM770 115L808 141 788 135 770 147 752 135 732 141z"
         fill="#FFFFFF"
-        fillOpacity="0.92"
+        fillOpacity="0.93"
       />
-      {/* Nearer range, overlapping the valleys of the far one */}
-      <path
-        d="M0 620V290L70 250 120 265 200 210 250 250 290 235 370 270 450 215 500 245 560 195 620 250 680 230 740 260 830 205 880 245 940 225 1000 255V620z"
-        fill="url(#tnco-mid)"
-      />
-      {/* Low hills */}
-      <path
-        d="M0 620V372l70-22 80 10 90-24 90 18 100-26 90 20 100-16 90 22 90-18 100 16 100-14V620z"
-        fill="url(#tnco-near)"
-      />
+      {/* Ground: fades the feet of the mountains into the black page */}
+      <rect y="300" width="1000" height="320" fill="url(#tnco-base)" />
     </svg>
   );
 }
