@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import WavingFlag from '@/components/WavingFlag';
+import BrandLogo from '@/components/BrandLogo';
 import { siteConfig } from '@/data/site-config';
 
 export default function Footer() {
@@ -9,9 +9,8 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link href="/" className="inline-flex items-center gap-2">
-              <WavingFlag decorative className="h-9 shrink-0" />
-              <span className="text-sm font-semibold tracking-wide text-white">Their Names Carry On</span>
+            <Link href="/" className="inline-flex" aria-label="Their Names Carry On - Home">
+              <BrandLogo className="h-24" />
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               Their Stories. Their Truth. Their Echo. A mission-driven community advocacy project

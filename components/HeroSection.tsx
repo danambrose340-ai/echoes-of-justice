@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import WavingFlag from '@/components/WavingFlag';
+import BrandLogo from '@/components/BrandLogo';
 
 export default function HeroSection() {
   return (
@@ -7,7 +7,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black" aria-hidden="true" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:py-24 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12 lg:py-28">
-        <WavingFlag className="w-full max-w-sm justify-self-start lg:order-last lg:max-w-none" />
+        <BrandLogo className="w-full max-w-md justify-self-start lg:order-last lg:max-w-none" />
         <div>
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
           Their Stories. Their Truth. Their Echo.

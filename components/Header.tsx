@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
-import WavingFlag from '@/components/WavingFlag';
+import BrandLogo from '@/components/BrandLogo';
 
 const NAV_ITEMS: Array<{ label: string; href: string; wideOnly?: boolean }> = [
   { label: 'About', href: '/about' },
@@ -42,13 +42,9 @@ export default function Header() {
         scrolled ? 'shadow-lg shadow-black/40' : ''
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-3" aria-label="Primary">
+      <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-1.5" aria-label="Primary">
         <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Their Names Carry On - Home">
-          <WavingFlag decorative className="h-11 shrink-0" />
-          <span className="font-serif text-[13px] font-bold uppercase leading-tight tracking-[0.14em] text-white">
-            Their Names
-            <span className="block border-t border-gold/70 pt-0.5 tracking-[0.3em]">Carry On</span>
-          </span>
+          <BrandLogo className="h-16" />
         </Link>
 
         <div className="hidden items-center gap-3 whitespace-nowrap text-[13px] uppercase tracking-wider text-gray-300 xl:flex">
