@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <Link href="/" className="inline-flex" aria-label="Their Names Carry On - Home">
-              <BrandLogo className="h-24" />
+              <BrandLogo className="h-28" />
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-gray-400">
               Their Stories. Their Truth. Their Echo. A mission-driven community advocacy project

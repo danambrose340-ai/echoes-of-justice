@@ -254,11 +254,11 @@ function create2dRenderer(canvas: HTMLCanvasElement, flag: HTMLCanvasElement, ma
 // two are alike: each has its own height, width, lean and snow cap. The tallest is in the
 // middle and in front.
 function Mountains() {
-  const fade = 'linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent)';
+  const fade = 'linear-gradient(90deg, transparent, rgba(0,0,0,0.78) 9%, #000 20%, #000 80%, rgba(0,0,0,0.78) 91%, transparent)';
   const ridge = { stroke: '#C9A227', strokeOpacity: 0.5, strokeWidth: 2, strokeLinejoin: 'round' as const };
   return (
     <svg
-      viewBox="0 0 1000 620"
+      viewBox="0 0 1000 760"
       preserveAspectRatio="none"
       className="absolute inset-0 h-full w-full"
       style={{ maskImage: fade, WebkitMaskImage: fade }}
@@ -285,21 +285,21 @@ function Mountains() {
           <stop offset="1" stopColor="#000000" />
         </linearGradient>
       </defs>
-      <rect width="1000" height="620" fill="url(#tnco-glow)" />
+      <rect width="1000" height="760" fill="url(#tnco-glow)" />
       {/* Left peak: the lowest and broadest, long gentle slope on its left. Behind. */}
-      <path d="M-725 620L215 150 842 620z" fill="url(#tnco-side)" {...ridge} />
+      <path d="M-925 760L215 190 975 760z" fill="url(#tnco-side)" {...ridge} />
       {/* Right peak: mid height, steeper on its right. Behind. */}
-      <path d="M6 620L800 128 1379 620z" fill="url(#tnco-side)" {...ridge} />
+      <path d="M-170 760L830 140 1559 760z" fill="url(#tnco-side)" {...ridge} />
       {/* Centre peak: tallest, in front, summit a little right of centre, steeper on its left. */}
-      <path d="M-195 620L520 62 1450 620z" fill="url(#tnco-centre)" {...ridge} />
+      <path d="M-390 760L520 50 1703 760z" fill="url(#tnco-centre)" {...ridge} />
       {/* Snow caps, each a different shape */}
       <path
-        d="M520 62L575 95 552 90 538 106 518 92 500 102 480 93zM215 150L243 171 228 168 214 180 196 170 165 175zM800 128L822 147 810 145 800 158 788 149 776 156 764 150z"
+        d="M520 50L608 103 571 95 549 120 517 98 488 114 456 100zM215 190L260 224 236 219 213 238 185 222 135 230zM830 140L865 170 846 167 830 188 811 174 792 185 772 175z"
         fill="#FFFFFF"
         fillOpacity="0.93"
       />
       {/* Ground: fades the feet of the mountains into the black page */}
-      <rect y="300" width="1000" height="320" fill="url(#tnco-base)" />
+      <rect y="430" width="1000" height="330" fill="url(#tnco-base)" />
     </svg>
   );
 }
@@ -408,7 +408,7 @@ export default function BrandLogo({ className = '' }: Props) {
   const viewWidth = aspect * 100;
 
   return (
-    <div className={`relative aspect-[1000/620] ${className}`} role="img" aria-label={NAME}>
+    <div className={`relative aspect-[1000/760] ${className}`} role="img" aria-label={NAME}>
       <Mountains />
       <div
         ref={boxRef}

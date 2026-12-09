@@ -44,7 +44,7 @@ export default function Header() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-1.5" aria-label="Primary">
         <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Their Names Carry On - Home">
-          <BrandLogo className="h-[4.5rem]" />
+          <BrandLogo className="h-20" />
         </Link>
 
         <div className="hidden items-center gap-3 whitespace-nowrap text-[13px] uppercase tracking-wider text-gray-300 xl:flex">
