@@ -1,5 +1,5 @@
 /**
- * Colorado figures shown on the home page.
+ * Colorado figures shown on the home page, a few at a time between its sections.
  *
  * Every number here was read on the source document itself on the `checked` date, and each
  * entry says exactly what the number counts and the period it covers. Do not add a figure
@@ -16,6 +16,7 @@
  *     the Denver figures below are the closest confirmed substitutes).
  */
 export interface ColoradoStat {
+  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict';
   value: string;
   label: string;
   period: string;
@@ -33,6 +34,7 @@ const DENVER_GAZETTE =
 
 export const coloradoStats: ColoradoStat[] = [
   {
+    id: 'homicides',
     value: '221',
     label: 'Homicides reported in Colorado',
     period: '2025',
@@ -41,6 +43,7 @@ export const coloradoStats: ColoradoStat[] = [
     sourceUrl: CRIME_TRENDS,
   },
   {
+    id: 'violent-crimes',
     value: '28,212',
     label: 'Violent crimes reported in Colorado',
     period: '2025',
@@ -49,6 +52,7 @@ export const coloradoStats: ColoradoStat[] = [
     sourceUrl: CRIME_TRENDS,
   },
   {
+    id: 'foster-care',
     value: '2,978',
     label: 'Children who entered foster care in Colorado',
     period: 'Fiscal year 2024',
@@ -57,6 +61,7 @@ export const coloradoStats: ColoradoStat[] = [
     sourceUrl: 'https://www.cwla.org/wp-content/uploads/2026/04/Colorado-2026.pdf',
   },
   {
+    id: 'denver-payouts',
     value: 'Almost $25 million',
     label: 'Paid out by Denver in claims related to the 2020 protests',
     period: 'As of June 2026',
@@ -65,6 +70,7 @@ export const coloradoStats: ColoradoStat[] = [
     sourceUrl: DENVER_GAZETTE,
   },
   {
+    id: 'denver-verdict',
     value: '$14 million',
     label: 'Jury verdict for 12 protesters against Denver',
     period: '2022 verdict, upheld on appeal',

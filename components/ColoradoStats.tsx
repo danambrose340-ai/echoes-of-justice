@@ -1,28 +1,34 @@
-import { coloradoStats, coloradoStatsChecked } from '@/data/colorado-stats';
+import { ColoradoStat, coloradoStats, coloradoStatsChecked } from '@/data/colorado-stats';
 
-export default function ColoradoStats() {
+interface Props {
+  /** Which figures this band shows, in order. */
+  ids: Array<ColoradoStat['id']>;
+  /** Short gold label above the band, e.g. "Violence in Colorado". */
+  label: string;
+}
+
+/** A slim band of one to three sourced Colorado figures, placed between home-page sections. */
+export default function ColoradoStats({ ids, label }: Props) {
+  const stats = ids
+    .map((id) => coloradoStats.find((stat) => stat.id === id))
+    .filter((stat): stat is ColoradoStat => Boolean(stat));
+  if (stats.length === 0) return null;
+
   return (
-    <section className="border-b border-gray-800 bg-black" aria-labelledby="colorado-stats-heading">
-      <div className="mx-auto max-w-7xl px-4 py-14">
-        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">By the numbers</p>
-        <h2 id="colorado-stats-heading" className="mt-2 max-w-2xl font-serif text-3xl font-bold text-white">
-          Violence, family separation and accountability in Colorado
-        </h2>
-        <p className="mt-3 max-w-2xl text-sm leading-6 text-gray-400">
-          Each figure links to the public record it comes from and says what it counts. We leave a
-          number out rather than publish one we could not confirm at its source.
-        </p>
-        <dl className="mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {coloradoStats.map((stat) => (
-            <div key={stat.label} className="flex flex-col border-t border-gray-800 pt-5">
-              <dd className="order-1 font-serif text-4xl font-bold leading-none text-gold-light sm:text-5xl">
+    <section className="border-t border-gray-800 bg-black" aria-label={label}>
+      <div className="mx-auto max-w-7xl px-4 py-12">
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">{label}</p>
+        <dl className={`mt-6 grid gap-x-12 gap-y-10 ${stats.length > 1 ? 'md:grid-cols-2' : ''} ${stats.length > 2 ? 'lg:grid-cols-3' : ''}`}>
+          {stats.map((stat) => (
+            <div key={stat.id} className="flex flex-col">
+              <dd className="order-1 font-serif text-5xl font-bold leading-none text-gold-light sm:text-6xl">
                 {stat.value}
               </dd>
-              <dt className="order-2 mt-3 font-serif text-lg font-bold leading-snug text-white">{stat.label}</dt>
+              <dt className="order-2 mt-3 font-serif text-xl font-bold leading-snug text-white">{stat.label}</dt>
               <dd className="order-3 mt-1 text-xs font-semibold uppercase tracking-wider text-gray-300">
                 {stat.period}
               </dd>
-              <dd className="order-4 mt-3 flex-1 text-sm leading-6 text-gray-400">{stat.note}</dd>
+              <dd className="order-4 mt-3 max-w-xl text-sm leading-6 text-gray-400">{stat.note}</dd>
               <dd className="order-5 mt-3 text-xs">
                 <a
                   href={stat.sourceUrl}
@@ -32,11 +38,11 @@ export default function ColoradoStats() {
                 >
                   Source: {stat.sourceName}
                 </a>
+                <span className="text-gray-500"> · checked {coloradoStatsChecked}</span>
               </dd>
             </div>
           ))}
         </dl>
-        <p className="mt-8 text-xs text-gray-500">Figures last checked {coloradoStatsChecked}.</p>
       </div>
     </section>
   );

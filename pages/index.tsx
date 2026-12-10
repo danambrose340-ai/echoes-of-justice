@@ -18,8 +18,8 @@ export default function HomePage() {
       <Header />
       <main>
         <HeroSection />
+        <ColoradoStats label="Violence in Colorado" ids={['homicides', 'violent-crimes']} />
         <ShootingCounter />
-        <ColoradoStats />
 
         <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="featured-cases">
           <div className="mb-8 flex items-end justify-between">
@@ -34,7 +34,9 @@ export default function HomePage() {
           <CasesGrid cases={featuredCases} />
         </section>
 
-        <section className="border-y border-gray-800 bg-black/60 py-16" aria-labelledby="featured-stories">
+        <ColoradoStats label="Accountability" ids={['denver-payouts', 'denver-verdict']} />
+
+        <section className="bg-black/60 py-16" aria-labelledby="featured-stories">
           <div className="mx-auto max-w-7xl px-4">
             <div className="mb-8 flex items-end justify-between">
               <div>
@@ -49,6 +51,8 @@ export default function HomePage() {
             <StoriesGrid stories={featuredStories} />
           </div>
         </section>
+
+        <ColoradoStats label="Family separation" ids={['foster-care']} />
 
         <DonateSection />
       </main>
