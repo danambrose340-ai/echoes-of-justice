@@ -88,7 +88,7 @@ export default function CasesPage() {
             Last checked {shootingsLastChecked}.
           </p>
           <p className="mt-2 max-w-3xl text-sm text-gray-500">
-            Colorado Springs matches the Gazette&rsquo;s published tallies. Denver is missing two 2025 shootings
+            Colorado Springs matches the Gazette&rsquo;s published tallies. Denver is missing one 2025 shooting
             that Denver&rsquo;s Office of the Independent Monitor counted but that we could not link to a published
             report, and Pueblo has no published tally, so the real numbers there may be higher.
           </p>

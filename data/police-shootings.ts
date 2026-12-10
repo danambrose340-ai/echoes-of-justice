@@ -9,10 +9,10 @@
 // the agency is named on each entry.
 //
 // Completeness: Colorado Springs police shootings match the Gazette's tallies
-// (nine in 2025, six in 2026 as of November 13, 2026). Denver is missing two
+// (nine in 2025, six in 2026 as of November 13, 2026). Denver is missing one
 // of the eleven 2025 shootings listed by the Office of the Independent Monitor
-// (January 21 and January 27, 2025), which had no published report we could
-// link, and has no official 2026 tally. Pueblo has no published tally.
+// (January 21, 2025), which had no published report we could link, and has no
+// official 2026 tally. Pueblo has no published tally.
 //
 // Names: a person is named only when they died and the linked source names
 // them. People who survived are not named here.
@@ -508,6 +508,17 @@ export const policeShootings: PoliceShooting[] = [
     review: 'District attorney ruled justified, October 30, 2025',
     sourceUrl: 'https://gazette.com/2025/10/30/2-cspd-officers-found-justified-by-da-in-fatal-february-shooting/',
     sourceName: 'The Gazette',
+  },
+  {
+    date: '2025-01-27',
+    area: 'Denver',
+    city: 'Denver',
+    agency: 'Denver Police Department',
+    location: '7-Eleven near East 35th Avenue and Colorado Boulevard',
+    outcome: 'not confirmed',
+    summary: 'Police said an officer exchanged gunfire with a man outside the store about midnight, in an incident in which two men were shot and killed. Two people were arrested. The report does not say the officer\'s shots hit anyone.',
+    sourceUrl: 'https://www.denvergazette.com/2025/01/28/police-arrest-19-year-old-man-in-connection-with-fatal-7-eleven-shooting-in-denver-3558f9fc-ddb6-11ef-ac3d-4f36cd16e18c',
+    sourceName: 'Denver Gazette',
   },
   {
     date: '2024-12-17',
