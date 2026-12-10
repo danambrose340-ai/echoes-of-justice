@@ -6,8 +6,10 @@
  * that has only been seen in a search result or a second-hand summary.
  *
  * Asked for but NOT included, because no figure could be confirmed at the source:
- *   - missing persons reported per year and how many are resolved (Colorado Bureau of
- *     Investigation pages could not be opened);
+ *   - missing ADULTS reported per year, and how many missing-person cases are resolved.
+ *     The missing-children figure below was read from screenshots of the CBI report that
+ *     the site owner supplied (the twelve monthly counts add up to the report's own total);
+ *     the recovery section of those screenshots was too small to read;
  *   - an all-time count of officers killed on duty (the home page already shows the
  *     Officer Down Memorial Page figure for 1926 to 2026);
  *   - a 2026 statewide count of police shootings (the home page shows this site's own
@@ -16,7 +18,7 @@
  *     the Denver figures below are the closest confirmed substitutes).
  */
 export interface ColoradoStat {
-  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict';
+  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict' | 'missing-children';
   value: string;
   label: string;
   period: string;
@@ -77,5 +79,14 @@ export const coloradoStats: ColoradoStat[] = [
     note: 'The jury found that officers violated the civil rights of 12 people during the May 2020 protests. A federal appeals court affirmed the verdict and ordered the city to pay.',
     sourceName: 'The Denver Gazette',
     sourceUrl: DENVER_GAZETTE,
+  },
+  {
+    id: 'missing-children',
+    value: '5,759',
+    label: 'Reports of missing children in Colorado',
+    period: '2024',
+    note: 'Children under 18 only, and a count of reports rather than of individual children: a child reported missing twice is counted twice. Most reports involved teenagers aged 14 to 17.',
+    sourceName: 'Colorado Bureau of Investigation, missing children report for 2024',
+    sourceUrl: 'https://cbi.colorado.gov/missing-children-annual-report',
   },
 ];

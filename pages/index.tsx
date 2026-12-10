@@ -52,7 +52,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <ColoradoStats label="Family separation" ids={['foster-care']} />
+        <ColoradoStats label="Children and families" ids={['missing-children', 'foster-care']} />
 
         <DonateSection />
       </main>
