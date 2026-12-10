@@ -22,11 +22,11 @@ export default function ContactPage() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-900 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="container mx-auto px-4 py-8">
         <div className="max-w-2xl mx-auto">
-          <h1 className="text-4xl font-bold mb-8">Contact Us</h1>
+          <h1 className="mb-8 font-serif text-4xl font-bold sm:text-5xl">Contact Us</h1>
           
           <p className="leading-7 text-gray-300">
             Use the form below for general questions, press requests, case information and partnership

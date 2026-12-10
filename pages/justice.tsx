@@ -60,7 +60,7 @@ export default function JusticePage() {
                 <h2 className="font-serif text-2xl font-bold">{item.title}</h2>
               </div>
               <p className="text-gray-300">{item.body}</p>
-              <p className="mt-4 rounded bg-gray-900 px-4 py-3 text-sm text-gray-500">
+              <p className="mt-4 rounded bg-neutral-900 px-4 py-3 text-sm text-gray-500">
                 <span className="font-semibold text-gray-400">Example: </span>
                 {item.example}
               </p>

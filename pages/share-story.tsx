@@ -40,23 +40,23 @@ export default function ShareStoryPage() {
         <form onSubmit={submit} className="space-y-5 rounded-xl border border-gray-800 bg-black/30 p-5 sm:p-7">
           <div>
             <label htmlFor="story-name" className="block text-sm font-medium text-gray-200">Your name</label>
-            <input id="story-name" name="name" required maxLength={120} autoComplete="name" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+            <input id="story-name" name="name" required maxLength={120} autoComplete="name" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
           </div>
           <div>
             <label htmlFor="story-email" className="block text-sm font-medium text-gray-200">Email for follow-up</label>
-            <input id="story-email" name="email" type="email" required maxLength={254} autoComplete="email" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+            <input id="story-email" name="email" type="email" required maxLength={254} autoComplete="email" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
           </div>
           <div>
             <label htmlFor="story-subject" className="block text-sm font-medium text-gray-200">Name of the person you want remembered</label>
-            <input id="story-subject" name="subject_name" required maxLength={120} className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+            <input id="story-subject" name="subject_name" required maxLength={120} className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
           </div>
           <div>
             <label htmlFor="story-relationship" className="block text-sm font-medium text-gray-200">Your relationship (optional)</label>
-            <input id="story-relationship" name="relationship" maxLength={80} className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+            <input id="story-relationship" name="relationship" maxLength={80} className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
           </div>
           <div>
             <label htmlFor="story-message" className="block text-sm font-medium text-gray-200">Your remembrance</label>
-            <textarea id="story-message" name="story" required minLength={20} maxLength={5000} rows={7} className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+            <textarea id="story-message" name="story" required minLength={20} maxLength={5000} rows={7} className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             <p className="mt-2 text-xs text-gray-500">Please share only what you have the right to provide and what you feel comfortable sending by email.</p>
           </div>
           <label className="flex items-start gap-3 text-sm leading-6 text-gray-300">

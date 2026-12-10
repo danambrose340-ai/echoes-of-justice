@@ -83,7 +83,7 @@ export default function SearchPage() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="e.g. Colorado, a name, or a case number"
-            className="flex-1 rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold"
+            className="flex-1 rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white outline-none focus:border-gold"
             autoComplete="off"
           />
           <button

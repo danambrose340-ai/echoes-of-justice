@@ -6,7 +6,7 @@ import { newsItems, newsLastChecked } from '@/data/news';
 
 export default function NewsPage() {
   return (
-    <div className="min-h-screen bg-neutral-900 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Head>
         <title>News &amp; Updates | Their Names Carry On</title>
         <meta

@@ -6,7 +6,7 @@ import { siteConfig } from '@/data/site-config';
 
 export default function StoriesPage() {
   return (
-    <div className="min-h-screen bg-neutral-900 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="mx-auto max-w-7xl px-4 py-12 sm:py-16">
         <header className="mb-10 flex flex-wrap items-end justify-between gap-6">

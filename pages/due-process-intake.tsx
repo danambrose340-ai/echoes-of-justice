@@ -79,49 +79,49 @@ export default function DueProcessIntakePage() {
               <label htmlFor="intake-name" className="block text-sm font-medium text-gray-200">
                 Your name <span className="text-gold">*</span>
               </label>
-              <input id="intake-name" name="name" required maxLength={120} autoComplete="name" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-name" name="name" required maxLength={120} autoComplete="name" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-email" className="block text-sm font-medium text-gray-200">
                 Email <span className="text-gold">*</span>
               </label>
-              <input id="intake-email" name="email" type="email" required maxLength={254} autoComplete="email" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-email" name="email" type="email" required maxLength={254} autoComplete="email" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-phone" className="block text-sm font-medium text-gray-200">
                 Phone (optional)
               </label>
-              <input id="intake-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-phone" name="phone" type="tel" maxLength={40} autoComplete="tel" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-county" className="block text-sm font-medium text-gray-200">
                 Colorado county <span className="text-gold">*</span>
               </label>
-              <input id="intake-county" name="county" required maxLength={80} placeholder="e.g. El Paso" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-county" name="county" required maxLength={80} placeholder="e.g. El Paso" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-agency" className="block text-sm font-medium text-gray-200">
                 County department or agency
               </label>
-              <input id="intake-agency" name="agency" maxLength={120} placeholder="e.g. El Paso County DHS" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-agency" name="agency" maxLength={120} placeholder="e.g. El Paso County DHS" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-case" className="block text-sm font-medium text-gray-200">
                 Case or docket number
               </label>
-              <input id="intake-case" name="case_number" maxLength={120} placeholder="Agency or court number, if you have it" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-case" name="case_number" maxLength={120} placeholder="Agency or court number, if you have it" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-removal-date" className="block text-sm font-medium text-gray-200">
                 Date of removal or first contact
               </label>
-              <input id="intake-removal-date" name="removal_date" maxLength={40} placeholder="MM/DD/YYYY" inputMode="numeric" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white" />
+              <input id="intake-removal-date" name="removal_date" maxLength={40} placeholder="MM/DD/YYYY" inputMode="numeric" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white" />
             </div>
             <div>
               <label htmlFor="intake-counsel" className="block text-sm font-medium text-gray-200">
                 Do you have a lawyer? <span className="text-gold">*</span>
               </label>
-              <select id="intake-counsel" name="has_counsel" required defaultValue="" className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white">
+              <select id="intake-counsel" name="has_counsel" required defaultValue="" className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white">
                 <option value="" disabled>
                   Select one
                 </option>
@@ -144,7 +144,7 @@ export default function DueProcessIntakePage() {
               maxLength={6000}
               rows={7}
               placeholder="Dates, who was involved, what the agency said the allegation was, whether there was a court order, and what has happened since."
-              className="mt-2 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white"
+              className="mt-2 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white"
             />
             <p className="mt-2 text-xs text-gray-500">
               Facts are more useful than conclusions. Include the date of any hearing you have

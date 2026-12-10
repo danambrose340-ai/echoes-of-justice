@@ -131,7 +131,7 @@ export default function FamilySeparationPage() {
             ))}
           </div>
 
-          <div className="mt-6 rounded-lg border border-gray-800 bg-gray-900/40 p-5">
+          <div className="mt-6 rounded-lg border border-gray-800 bg-neutral-900/40 p-5">
             <p className="text-sm leading-relaxed text-gray-300">
               <span className="font-semibold text-white">Colorado, in context.</span> About 3,097
               Colorado children entered out-of-home care in 2022, and 3,022 exited. Colorado is not
@@ -234,7 +234,7 @@ export default function FamilySeparationPage() {
                 </div>
                 <h3 className="mt-3 font-serif text-2xl font-bold text-white">{item.title}</h3>
                 <p className="mt-3 leading-relaxed text-gray-300">{item.summary}</p>
-                <p className="mt-4 rounded border-l-4 border-gray-700 bg-gray-900/60 px-4 py-3 text-sm leading-relaxed text-gray-400">
+                <p className="mt-4 rounded border-l-4 border-gray-700 bg-neutral-900/60 px-4 py-3 text-sm leading-relaxed text-gray-400">
                   <span className="font-semibold uppercase tracking-wider text-gray-300">What happened next: </span>
                   {item.outcome}
                 </p>

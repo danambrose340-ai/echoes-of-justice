@@ -79,7 +79,7 @@ export default function RightsCardPage() {
               </li>
             ))}
           </ol>
-          <div className="print-note mt-4 rounded-lg border border-gray-800 bg-gray-900/40 p-4">
+          <div className="print-note mt-4 rounded-lg border border-gray-800 bg-neutral-900/40 p-4">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-gray-400">
               The law this section relies on
             </h3>
@@ -145,7 +145,7 @@ export default function RightsCardPage() {
           </div>
         </section>
 
-        <section className="print-note mt-8 rounded-lg border border-gray-800 bg-gray-900/40 p-4">
+        <section className="print-note mt-8 rounded-lg border border-gray-800 bg-neutral-900/40 p-4">
           <h2 className="text-xs font-semibold uppercase tracking-wider text-gray-400">
             The law this page relies on
           </h2>

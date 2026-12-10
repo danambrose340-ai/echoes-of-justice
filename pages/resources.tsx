@@ -4,10 +4,10 @@ import { siteConfig } from '@/data/site-config';
 
 export default function ResourcesPage() {
   return (
-    <div className="min-h-screen bg-neutral-900 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="container mx-auto px-4 py-8">
-        <h1 className="text-4xl font-bold mb-8">Resources</h1>
+        <h1 className="mb-8 font-serif text-4xl font-bold sm:text-5xl">Resources</h1>
         <p className="text-gray-400 mb-12 max-w-3xl">
           Crisis lines, victim assistance, legal help, and oversight offices for families in
           Colorado. Each listing was checked against the organization&rsquo;s own website on

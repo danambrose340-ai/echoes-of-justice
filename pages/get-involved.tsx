@@ -85,7 +85,7 @@ export default function GetInvolvedPage() {
           ))}
         </ul>
 
-        <section className="mt-12 rounded-lg border border-gray-800 bg-gray-900/40 p-6" aria-labelledby="public-heading">
+        <section className="mt-12 rounded-lg border border-gray-800 bg-neutral-900/40 p-6" aria-labelledby="public-heading">
           <h2 id="public-heading" className="font-serif text-2xl font-bold">
             Use your voice where you live
           </h2>

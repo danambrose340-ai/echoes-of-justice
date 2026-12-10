@@ -68,7 +68,7 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-gray-800 pt-6 text-xs text-gray-500 sm:flex-row">
           <span>© {year} Their Names Carry On. All rights reserved.</span>
-          <span>Colorado Springs · Community advocacy · Not a licensed nonprofit</span>
+          <span>Denver · Colorado Springs · Pueblo · Community advocacy · Not a licensed nonprofit</span>
         </div>
       </div>
     </footer>

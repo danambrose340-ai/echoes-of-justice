@@ -7,10 +7,10 @@ import { missingPersonsLastVerified, missingPersonsSource } from '@/data/missing
 
 export default function MissingPage() {
   return (
-    <div className="min-h-screen bg-neutral-900 text-white">
+    <div className="min-h-screen bg-black text-white">
       <Header />
       <main className="container mx-auto px-4 py-8">
-        <h1 className="text-4xl font-bold mb-8">Missing Persons</h1>
+        <h1 className="mb-8 font-serif text-4xl font-bold sm:text-5xl">Missing Persons</h1>
         <p className="text-gray-400 mb-6 max-w-3xl">
           Open long-term missing-person cases from Colorado, with a focus on the Colorado Springs,
           Denver and Pueblo areas, drawn from the state&apos;s official

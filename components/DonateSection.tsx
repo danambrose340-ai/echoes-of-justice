@@ -68,7 +68,7 @@ export default function DonateSection() {
           min={1}
           value={amount}
           onChange={(e) => setAmount(Math.max(1, parseInt(e.target.value) || 1))}
-          className="mt-1 w-full rounded border border-gray-700 bg-gray-900 px-4 py-3 text-white outline-none focus:border-gold"
+          className="mt-1 w-full rounded border border-gray-700 bg-neutral-900 px-4 py-3 text-white outline-none focus:border-gold"
         />
 
         {hasMonthly && (

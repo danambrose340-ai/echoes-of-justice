@@ -24,8 +24,8 @@ export default function MerchPage() {
           <h1 className="mt-2 font-serif text-4xl font-bold">Merchandise</h1>
           <p className="mt-3 max-w-2xl text-gray-400">
             {ORDERING_OPEN
-              ? 'The Echoes of Justice collection. Tees and hoodies are printed to order and shipped by our print partner. Pick a style and color, then choose Buy to select your size and check out on their store. Accessories are coming soon.'
-              : 'The Echoes of Justice collection. Ordering is not open yet. Prices, sizes and shipping details will be posted here when it opens.'}
+              ? 'Our original collection, printed under our first name, Echoes of Justice. Tees and hoodies are printed to order and shipped by our print partner. Pick a style and color, then choose Buy to select your size and check out on their store. Accessories are coming soon.'
+              : 'Our original collection, printed under our first name, Echoes of Justice. Ordering is not open yet. Prices, sizes and shipping details will be posted here when it opens.'}
           </p>
         </header>
 
