@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import {
+  counterSinceIso,
   policeShootings,
   shootingsIncompleteCities,
   shootingsLastChecked,
@@ -14,9 +15,10 @@ function joinNames(names: string[]): string {
 }
 
 export default function ShootingCounter() {
-  const total = policeShootings.length;
+  const counted = policeShootings.filter((s) => s.date >= counterSinceIso);
+  const total = counted.length;
   const byCity = new Map<string, number>();
-  policeShootings.forEach((s) => byCity.set(s.city, (byCity.get(s.city) || 0) + 1));
+  counted.forEach((s) => byCity.set(s.area, (byCity.get(s.area) || 0) + 1));
   const cities = Array.from(byCity.entries()).sort((a, b) => b[1] - a[1]);
 
   return (
@@ -31,7 +33,7 @@ export default function ShootingCounter() {
         <div className="max-w-xl">
           <h2 id="counter-heading" className="font-serif text-2xl font-bold leading-snug text-white">
             <span className="sr-only">{total} </span>
-            Documented police shootings in {joinNames(cities.map(([city]) => city))} since {shootingsSince}
+            Documented police shootings in the {joinNames(cities.map(([city]) => city))} areas since {shootingsSince}
           </h2>
           {cities.length > 1 && (
             <p className="mt-2 text-sm uppercase tracking-wider text-gray-300">
@@ -39,7 +41,7 @@ export default function ShootingCounter() {
             </p>
           )}
           <p className="mt-2 leading-7 text-gray-400">
-            Each one is an incident in which city police officers fired at a person. The count
+            Each one is an incident in which a law-enforcement officer fired at a person. The count
             comes from published reporting and official records, and was last checked{' '}
             {shootingsLastChecked}.
             {shootingsIncompleteCities.length > 0 && (
