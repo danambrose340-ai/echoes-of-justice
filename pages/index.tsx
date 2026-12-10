@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import HeroSection from '@/components/HeroSection';
 import ShootingCounter from '@/components/ShootingCounter';
+import ColoradoStats from '@/components/ColoradoStats';
 import CasesGrid from '@/components/CasesGrid';
 import StoriesGrid from '@/components/StoriesGrid';
 import DonateSection from '@/components/DonateSection';
@@ -18,6 +19,7 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <ShootingCounter />
+        <ColoradoStats />
 
         <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="featured-cases">
           <div className="mb-8 flex items-end justify-between">
