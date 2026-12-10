@@ -36,6 +36,8 @@ export interface ColoradoStat {
     | 'officers-denver'
     | 'officers-colorado-springs'
     | 'officers-pueblo';
+  /** Where the figure applies: the whole state, or one of the areas the site covers. */
+  scope: 'Statewide' | 'Denver' | 'Colorado Springs area' | 'Pueblo area';
   value: string;
   label: string;
   period: string;
@@ -54,6 +56,7 @@ const DENVER_GAZETTE =
 export const coloradoStats: ColoradoStat[] = [
   {
     id: 'homicides',
+    scope: 'Statewide',
     value: '221',
     label: 'Homicides reported in Colorado',
     period: '2025',
@@ -63,6 +66,7 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'violent-crimes',
+    scope: 'Statewide',
     value: '28,212',
     label: 'Violent crimes reported in Colorado',
     period: '2025',
@@ -72,6 +76,7 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'foster-care',
+    scope: 'Statewide',
     value: '2,978',
     label: 'Children who entered foster care in Colorado',
     period: 'Fiscal year 2024',
@@ -81,6 +86,7 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'denver-payouts',
+    scope: 'Denver',
     value: 'Almost $25 million',
     label: 'Paid out by Denver in claims related to the 2020 protests',
     period: 'As of June 2026',
@@ -90,6 +96,7 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'denver-verdict',
+    scope: 'Denver',
     value: '$14 million',
     label: 'Jury verdict for 12 protesters against Denver',
     period: '2022 verdict, upheld on appeal',
@@ -99,6 +106,7 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'missing-children',
+    scope: 'Statewide',
     value: '5,759',
     label: 'Reports of missing children in Colorado',
     period: '2024',
@@ -108,8 +116,9 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'officers-denver',
+    scope: 'Denver',
     value: '82',
-    label: 'Denver: officers who died in the line of duty',
+    label: 'Officers who died in the line of duty',
     period: '1862 to 2026',
     note: 'Denver Police Department (74), Denver Sheriff\'s Department (7) and Denver Park Police (1), from all causes. Suburban departments are not included.',
     sourceName: 'Officer Down Memorial Page, Colorado',
@@ -117,8 +126,9 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'officers-colorado-springs',
+    scope: 'Colorado Springs area',
     value: '22',
-    label: 'Colorado Springs area: officers who died in the line of duty',
+    label: 'Officers who died in the line of duty',
     period: '1862 to 2026',
     note: 'Colorado Springs Police Department (12), El Paso County Sheriff\'s Office (6), Fountain (2), Manitou Springs (1) and the university police at UCCS (1), from all causes.',
     sourceName: 'Officer Down Memorial Page, Colorado',
@@ -126,8 +136,9 @@ export const coloradoStats: ColoradoStat[] = [
   },
   {
     id: 'officers-pueblo',
+    scope: 'Pueblo area',
     value: '19',
-    label: 'Pueblo area: officers who died in the line of duty',
+    label: 'Officers who died in the line of duty',
     period: '1862 to 2026',
     note: 'Pueblo Police Department (12), Pueblo County Sheriff\'s Office (5), and the former Pueblo Constable\'s Office (1) and Central Pueblo Marshal\'s Office (1), from all causes.',
     sourceName: 'Officer Down Memorial Page, Colorado',

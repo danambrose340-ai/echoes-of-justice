@@ -58,7 +58,7 @@ export default function ShootingCounter() {
       <div className="border-t border-gray-800">
         <div className="mx-auto max-w-7xl px-4 py-12">
           <h2 id="toll-heading" className="text-center font-serif text-2xl font-bold text-white">
-            The toll in Colorado, on both sides of the badge
+            The toll statewide, on both sides of the badge
           </h2>
           <p className="mx-auto mt-2 max-w-3xl text-center text-sm leading-6 text-gray-400">
             <span className="font-semibold text-red-400">Red</span> counts people harmed by police.{' '}
@@ -92,7 +92,7 @@ export default function ShootingCounter() {
                   </p>
                   <h3 className="mt-3 font-serif text-lg font-bold leading-snug text-white">{figure.label}</h3>
                   <p className="mt-1 text-sm font-semibold uppercase tracking-wider text-gray-300">
-                    Colorado · {figure.period}
+                    Statewide · {figure.period}
                   </p>
                   <p className="mt-3 flex-1 text-sm leading-6 text-gray-400">{figure.note}</p>
                   <a

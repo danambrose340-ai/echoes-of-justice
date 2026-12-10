@@ -21,6 +21,15 @@ export default function ColoradoStats({ ids, label }: Props) {
         <dl className={`mt-6 grid gap-x-12 gap-y-10 ${stats.length > 1 ? 'md:grid-cols-2' : ''} ${stats.length > 2 ? 'lg:grid-cols-3' : ''}`}>
           {stats.map((stat) => (
             <div key={stat.id} className="flex flex-col">
+              <dd className="order-first mb-3">
+                <span
+                  className={`inline-block rounded-full border px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] ${
+                    stat.scope === 'Statewide' ? 'border-gray-600 text-gray-200' : 'border-gold/70 text-gold-light'
+                  }`}
+                >
+                  {stat.scope}
+                </span>
+              </dd>
               <dd className="order-1 font-serif text-5xl font-bold leading-none text-gold-light sm:text-6xl">
                 {stat.value}
               </dd>
