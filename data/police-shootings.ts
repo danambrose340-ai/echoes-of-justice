@@ -35,7 +35,7 @@ export const counterSinceIso = '2026-01-01';
 export const shootingsSince = 'January 1, 2026';
 export const recordSince = 'December 9, 2024';
 export const shootingsIncompleteCities = ['Denver', 'Pueblo'];
-export const shootingsLastChecked = 'December 9, 2026';
+export const shootingsLastChecked = 'December 10, 2026';
 
 export const policeShootings: PoliceShooting[] = [
   {
@@ -44,8 +44,8 @@ export const policeShootings: PoliceShooting[] = [
     city: 'Denver',
     agency: 'Denver Police Department',
     location: 'Near 19th Street and Chestnut Place',
-    outcome: 'not confirmed',
-    summary: 'Police said a man who had called saying he was suicidal and armed was shot by officers, and that an officer was struck, possibly on the duty belt, with a non-serious injury.',
+    outcome: 'killed',
+    summary: 'Police said a man who had called saying he was suicidal and armed was shot by officers, and that an officer was struck, possibly on the duty belt, with a non-serious injury. The Denver Office of the Medical Examiner later listed the man\'s death.',
     sourceUrl: 'https://www.denvergazette.com/2026/11/28/denver-police-investigating-officer-shooting-downtown/',
     sourceName: 'Denver Gazette',
   },
@@ -112,8 +112,8 @@ export const policeShootings: PoliceShooting[] = [
     city: 'Denver',
     agency: 'Denver Police Department',
     location: 'Near East 50th Avenue and Washington Street',
-    outcome: 'injured',
-    summary: 'Police said the man ran toward an officer carrying a 10-inch kitchen knife and the officer fired six shots. He was hospitalized.',
+    outcome: 'killed',
+    summary: 'Police said the man ran toward an officer carrying a 10-inch kitchen knife and the officer fired six shots. He was hospitalized. He died later; the Denver Office of the Medical Examiner was notified of his death on August 30, 2026.',
     sourceUrl: 'https://www.denvergazette.com/2026/07/14/bodycam-footage-shows-denver-police-shoot-man-who-charged-officer-with-knife/',
     sourceName: 'Denver Gazette',
   },
