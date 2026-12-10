@@ -6,7 +6,7 @@ import { useRouter } from 'next/router';
 import BrandLogo from '@/components/BrandLogo';
 
 const NAV_ITEMS: Array<{ label: string; href: string; wideOnly?: boolean }> = [
-  { label: 'About', href: '/about' },
+  { label: 'About Us', href: '/about' },
   { label: 'Cases', href: '/cases' },
   { label: 'Missing', href: '/missing' },
   { label: 'Stories', href: '/stories' },
