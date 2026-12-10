@@ -32,7 +32,7 @@ export default function StoryDetailPage({ story }: Props) {
         <meta name="description" content={story.quote} />
         <meta property="og:title" content={`${story.name} – Remembrance`} />
         <meta property="og:description" content={story.quote} />
-        <meta property="og:image" content={`https://echoesofjustice.org${story.photo}`} />
+        <meta property="og:image" content={`https://theirnamescarryon.netlify.app${story.photo}`} />
       </Head>
       <Head>
         <meta name="robots" content="index, follow" />

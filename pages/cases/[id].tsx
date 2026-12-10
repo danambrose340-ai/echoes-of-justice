@@ -63,7 +63,7 @@ export default function CaseDetailPage({ caseItem, related }: Props) {
         <meta property="og:title" content={caseItem.name} />
         <meta property="og:description" content={caseItem.summary} />
         {caseItem.img && (
-          <meta property="og:image" content={`https://echoesofjustice.org${caseItem.img}`} />
+          <meta property="og:image" content={`https://theirnamescarryon.netlify.app${caseItem.img}`} />
         )}
       </Head>
       <Head>

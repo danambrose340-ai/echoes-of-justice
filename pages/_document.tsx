@@ -13,8 +13,8 @@ export default function Document() {
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: 'Their Names Carry On',
-              url: 'https://echoesofjustice.org',
-              logo: 'https://echoesofjustice.org/images/brand/their-names-carry-on-social.png',
+              url: 'https://theirnamescarryon.netlify.app',
+              logo: 'https://theirnamescarryon.netlify.app/images/brand/their-names-carry-on-social.png',
               description:
                 'Born from loss and driven by truth, Their Names Carry On stands for remembrance, accountability, healing, and change.',
               areaServed: 'US-CO',
