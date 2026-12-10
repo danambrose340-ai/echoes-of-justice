@@ -18,7 +18,10 @@ export default function HomePage() {
       <Header />
       <main>
         <HeroSection />
-        <ColoradoStats label="Violence in Colorado" ids={['homicides', 'violent-crimes']} />
+        <ColoradoStats
+          label="Violent crime where we work"
+          ids={['violent-denver', 'violent-colorado-springs', 'violent-pueblo']}
+        />
         <ShootingCounter />
         <ColoradoStats
           label="Officers lost in the line of duty"
@@ -38,7 +41,7 @@ export default function HomePage() {
           <CasesGrid cases={featuredCases} />
         </section>
 
-        <ColoradoStats label="Accountability" ids={['denver-payouts', 'denver-verdict']} />
+        <ColoradoStats label="Violence and accountability" ids={['homicides', 'denver-payouts', 'denver-verdict']} />
 
         <section className="bg-black/60 py-16" aria-labelledby="featured-stories">
           <div className="mx-auto max-w-7xl px-4">

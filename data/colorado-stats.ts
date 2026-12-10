@@ -31,13 +31,13 @@
  *     the Denver figures below are the closest confirmed substitutes).
  */
 export interface ColoradoStat {
-  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict'
+  id: 'homicides' | 'violent-denver' | 'violent-colorado-springs' | 'violent-pueblo' | 'foster-care' | 'denver-payouts' | 'denver-verdict'
     | 'missing-children'
     | 'officers-denver'
     | 'officers-colorado-springs'
     | 'officers-pueblo';
   /** Where the figure applies: the whole state, or one of the areas the site covers. */
-  scope: 'Statewide' | 'Denver' | 'Colorado Springs area' | 'Pueblo area';
+  scope: 'Statewide' | 'Denver' | 'Colorado Springs' | 'Pueblo' | 'Colorado Springs area' | 'Pueblo area';
   value: string;
   label: string;
   period: string;
@@ -65,12 +65,32 @@ export const coloradoStats: ColoradoStat[] = [
     sourceUrl: CRIME_TRENDS,
   },
   {
-    id: 'violent-crimes',
-    scope: 'Statewide',
-    value: '28,212',
-    label: 'Violent crimes reported in Colorado',
+    id: 'violent-denver',
+    scope: 'Denver',
+    value: '6,854',
+    label: 'Violent crimes reported by Denver police',
     period: '2025',
-    note: 'Down from 31,584 in 2024, a drop of 10.7 percent in the violent crime rate.',
+    note: 'Down from 7,694 in 2024, a drop of 10.9 percent. Crimes recorded by the Denver Police Department only.',
+    sourceName: 'Colorado Division of Criminal Justice, Crime Trends report (CBI data)',
+    sourceUrl: CRIME_TRENDS,
+  },
+  {
+    id: 'violent-colorado-springs',
+    scope: 'Colorado Springs',
+    value: '3,785',
+    label: 'Violent crimes reported by Colorado Springs police',
+    period: '2025',
+    note: 'Down from 4,005 in 2024, a drop of 5.5 percent. Crimes recorded by the Colorado Springs Police Department only, not the sheriff or neighboring towns.',
+    sourceName: 'Colorado Division of Criminal Justice, Crime Trends report (CBI data)',
+    sourceUrl: CRIME_TRENDS,
+  },
+  {
+    id: 'violent-pueblo',
+    scope: 'Pueblo',
+    value: '1,342',
+    label: 'Violent crimes reported by Pueblo police',
+    period: '2025',
+    note: 'Down from 1,666 in 2024, a drop of 19.4 percent. Crimes recorded by the Pueblo Police Department only.',
     sourceName: 'Colorado Division of Criminal Justice, Crime Trends report (CBI data)',
     sourceUrl: CRIME_TRENDS,
   },
