@@ -20,6 +20,10 @@ export default function HomePage() {
         <HeroSection />
         <ColoradoStats label="Violence in Colorado" ids={['homicides', 'violent-crimes']} />
         <ShootingCounter />
+        <ColoradoStats
+          label="Officers lost in the line of duty"
+          ids={['officers-denver', 'officers-colorado-springs', 'officers-pueblo']}
+        />
 
         <section className="mx-auto max-w-7xl px-4 py-16" aria-labelledby="featured-cases">
           <div className="mb-8 flex items-end justify-between">

@@ -10,15 +10,32 @@
  *     The missing-children figure below was read from screenshots of the CBI report that
  *     the site owner supplied (the twelve monthly counts add up to the report's own total);
  *     the recovery section of those screenshots was too small to read;
- *   - an all-time count of officers killed on duty (the home page already shows the
- *     Officer Down Memorial Page figure for 1926 to 2026);
+ *   - a STATEWIDE all-time count of officers killed on duty is deliberately left out: the
+ *     site covers Denver, Colorado Springs and Pueblo, so the three area counts below are
+ *     shown instead. They were counted from the Officer Down Memorial Page's Colorado list
+ *     (355 officers, 1862 to November 2026) as supplied in screenshots by the site owner on
+ *     December 9, 2026: every card's agency was transcribed and the transcription totalled
+ *     355. An area is the city's own agencies plus its county's:
+ *       Denver: Denver Police Department 74, Denver Sheriff's Department 7, Denver Park
+ *         Police Department 1. Suburbs (Aurora, Lakewood, Arvada and others) not included.
+ *       Colorado Springs: Colorado Springs Police Department 12, El Paso County Sheriff's
+ *         Office 6, Fountain Police Department 2, Manitou Springs Police Department 1,
+ *         University of Colorado at Colorado Springs Police Department 1.
+ *       Pueblo: Pueblo Police Department 12, Pueblo County Sheriff's Office 5, Pueblo
+ *         Constable's Office 1, Central Pueblo Marshal's Office 1.
+ *     State agencies (State Patrol, Corrections and others) cannot be placed in an area
+ *     from the list and are in none of the three counts.
  *   - a 2026 statewide count of police shootings (the home page shows this site's own
  *     documented count for three cities);
  *   - an all-time count of lawsuits won against police (no such count appears to exist;
  *     the Denver figures below are the closest confirmed substitutes).
  */
 export interface ColoradoStat {
-  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict' | 'missing-children';
+  id: 'homicides' | 'violent-crimes' | 'foster-care' | 'denver-payouts' | 'denver-verdict'
+    | 'missing-children'
+    | 'officers-denver'
+    | 'officers-colorado-springs'
+    | 'officers-pueblo';
   value: string;
   label: string;
   period: string;
@@ -88,5 +105,32 @@ export const coloradoStats: ColoradoStat[] = [
     note: 'Children under 18 only, and a count of reports rather than of individual children: a child reported missing twice is counted twice. Most reports involved teenagers aged 14 to 17.',
     sourceName: 'Colorado Bureau of Investigation, missing children report for 2024',
     sourceUrl: 'https://cbi.colorado.gov/missing-children-annual-report',
+  },
+  {
+    id: 'officers-denver',
+    value: '82',
+    label: 'Denver: officers who died in the line of duty',
+    period: '1862 to 2026',
+    note: 'Denver Police Department (74), Denver Sheriff\'s Department (7) and Denver Park Police (1), from all causes. Suburban departments are not included.',
+    sourceName: 'Officer Down Memorial Page, Colorado',
+    sourceUrl: 'https://www.odmp.org/search/browse/colorado',
+  },
+  {
+    id: 'officers-colorado-springs',
+    value: '22',
+    label: 'Colorado Springs area: officers who died in the line of duty',
+    period: '1862 to 2026',
+    note: 'Colorado Springs Police Department (12), El Paso County Sheriff\'s Office (6), Fountain (2), Manitou Springs (1) and the university police at UCCS (1), from all causes.',
+    sourceName: 'Officer Down Memorial Page, Colorado',
+    sourceUrl: 'https://www.odmp.org/search/browse/colorado',
+  },
+  {
+    id: 'officers-pueblo',
+    value: '19',
+    label: 'Pueblo area: officers who died in the line of duty',
+    period: '1862 to 2026',
+    note: 'Pueblo Police Department (12), Pueblo County Sheriff\'s Office (5), and the former Pueblo Constable\'s Office (1) and Central Pueblo Marshal\'s Office (1), from all causes.',
+    sourceName: 'Officer Down Memorial Page, Colorado',
+    sourceUrl: 'https://www.odmp.org/search/browse/colorado',
   },
 ];
