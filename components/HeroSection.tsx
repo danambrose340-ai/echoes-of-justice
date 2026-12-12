@@ -1,8 +1,6 @@
 import Link from 'next/link';
-import { Playfair_Display } from 'next/font/google';
 
 // Heavy high-contrast display serif for the site name.
-const display = Playfair_Display({ weight: '900', subsets: ['latin'], display: 'swap' });
 
 export default function HeroSection() {
   return (
@@ -15,7 +13,7 @@ export default function HeroSection() {
           Their Stories. Their Truth. Their Echo.
         </p>
         <h1
-          className={`${display.className} max-w-5xl text-5xl uppercase leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl`}
+          className={`font-serif max-w-5xl text-5xl uppercase leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl`}
         >
           Their Names <span className="block">Carry On</span>
         </h1>

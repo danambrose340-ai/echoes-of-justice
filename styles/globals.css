@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Rademos';
+  src: url('/fonts/rademos.woff2') format('woff2');
+  /* One drawn weight: claim the whole range so browsers do not fake a bold. */
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --black: #0a0a0a;
   --charcoal: #1a1a1a;
@@ -70,7 +79,7 @@ textarea:focus-visible {
 
 /* Serif accent typography */
 .serif {
-  font-family: 'Merriweather', Georgia, serif;
+  font-family: 'Rademos', 'Merriweather', Georgia, serif;
 }
 
 /* Editorial badges */

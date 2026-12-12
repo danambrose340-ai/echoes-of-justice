@@ -1,12 +1,12 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Anton } from 'next/font/google';
 
 // The logo is the name itself. The letters are a window onto a waving flag (green and
 // white stripes, white stars on gold), and the Rocky Mountains stand behind the words.
 
-const anton = Anton({ weight: '400', subsets: ['latin'], display: 'swap' });
+// The lettering uses the Rademos typeface, declared in styles/globals.css.
+const FAMILY = 'Rademos';
 
 const NAME = 'Their Names Carry On';
 const LINES = ['THEIR NAMES', 'CARRY ON'];
@@ -303,8 +303,7 @@ export default function BrandLogo({ className = '' }: Props) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [aspect, setAspect] = useState(FALLBACK_ASPECT);
   const [live, setLive] = useState(false);
-  // Only the web font itself: next/font's metric fallback is a local face that may be missing.
-  const family = anton.style.fontFamily.split(',')[0];
+  const family = FAMILY;
 
   useEffect(() => {
     const box = boxRef.current;

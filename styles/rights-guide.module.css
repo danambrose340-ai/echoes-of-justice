@@ -92,7 +92,7 @@
 }
 
 .doc :global(h1) {
-  font-family: Merriweather, Georgia, serif;
+  font-family: Rademos, Merriweather, Georgia, serif;
   font-size: clamp(2.1rem, 5vw, 3.2rem);
   font-weight: 700;
   line-height: 1.1;
@@ -138,7 +138,7 @@
 }
 
 .doc :global(h2) {
-  font-family: Merriweather, Georgia, serif;
+  font-family: Rademos, Merriweather, Georgia, serif;
   font-size: 1.85rem;
   font-weight: 700;
   line-height: 1.2;
@@ -147,7 +147,7 @@
 
 .doc :global(h3) {
   margin-top: 2rem;
-  font-family: Merriweather, Georgia, serif;
+  font-family: Rademos, Merriweather, Georgia, serif;
   font-size: 1.2rem;
   font-weight: 700;
   color: #e3c565;
@@ -222,7 +222,7 @@
 }
 
 .doc :global(.num) {
-  font-family: Merriweather, Georgia, serif;
+  font-family: Rademos, Merriweather, Georgia, serif;
   font-weight: 700;
   color: #c9a227;
 }

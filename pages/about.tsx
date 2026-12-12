@@ -3,9 +3,7 @@ import Footer from '@/components/Footer';
 import EditorialBadge from '@/components/EditorialBadge';
 import Head from 'next/head';
 import Link from 'next/link';
-import { Playfair_Display } from 'next/font/google';
 
-const display = Playfair_Display({ weight: '900', subsets: ['latin'], display: 'swap' });
 
 const editorialTypes = [
   { type: 'verified' as const, label: 'Verified Facts', note: 'Confirmed through primary documents, court records, or multiple independent sources.' },
@@ -37,7 +35,7 @@ export default function AboutPage() {
       <main className="mx-auto max-w-4xl px-4 py-16">
         <header className="mb-12">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">About Us</p>
-          <h1 className={`${display.className} mt-3 text-5xl uppercase leading-[0.95] tracking-tight sm:text-6xl`}>
+          <h1 className={`font-serif mt-3 text-5xl uppercase leading-[0.95] tracking-tight sm:text-6xl`}>
             Their Names Carry On
           </h1>
           <p className="mt-6 font-serif text-xl leading-relaxed text-gold-light">
