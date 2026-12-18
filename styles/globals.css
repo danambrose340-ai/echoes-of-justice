@@ -2,6 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Hellios Gothic is the lettering of the stamp logo; headings use it to match. */
+@font-face {
+  font-family: 'Hellios Gothic';
+  src: url('/fonts/hellios-gothic.woff2') format('woff2');
+  /* One drawn weight: claim the whole range so browsers do not fake a bold. */
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @font-face {
   font-family: 'Rademos';
   src: url('/fonts/rademos.woff2') format('woff2');
@@ -79,7 +89,17 @@ textarea:focus-visible {
 
 /* Serif accent typography */
 .serif {
-  font-family: 'Rademos', 'Merriweather', Georgia, serif;
+  font-family: 'Hellios Gothic', 'Merriweather', Georgia, serif;
+}
+
+/* Display lettering, styled like the title on the stamp logo: the letters sit close
+   together and a forest-green outline is drawn behind them, so each word reads as one
+   outlined shape. Sizes are in em so the outline scales with the heading. */
+.font-serif,
+.serif {
+  letter-spacing: -0.035em;
+  -webkit-text-stroke: 0.11em #2a7343;
+  paint-order: stroke fill;
 }
 
 /* Editorial badges */
