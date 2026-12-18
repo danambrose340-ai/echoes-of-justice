@@ -88,7 +88,7 @@ export default function CasesPage() {
             Last checked {shootingsLastChecked}.
           </p>
           <p className="mt-2 max-w-3xl text-sm text-gray-500">
-            Colorado Springs matches the Gazette&rsquo;s published tallies. Denver is missing two 2025 shootings
+            Colorado Springs matches the Gazette&rsquo;s published tallies. Denver is missing one 2025 shooting
             that Denver&rsquo;s Office of the Independent Monitor counted but that we could not link to a published
             report, and Pueblo has no published tally, so the real numbers there may be higher.
           </p>
@@ -104,7 +104,8 @@ export default function CasesPage() {
             Colorado Springs and Pueblo areas since {communityViolenceSince}. This is not a complete count of
             homicides. It lists cases with a published police, coroner or news report. Victims are named when the
             source names them. People who were arrested or charged are not named, because an arrest is not a
-            conviction. Last checked {communityViolenceLastChecked}.
+            conviction. Some Denver entries rest on the Denver Medical Examiner&rsquo;s ruling alone; those say
+            only that the death was ruled a homicide. Last checked {communityViolenceLastChecked}.
           </p>
           <p className="mt-2 max-w-3xl text-sm text-gray-500">
             If you know something about an unsolved case, call the number on the entry or the investigating

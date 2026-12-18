@@ -9,10 +9,10 @@
 // the agency is named on each entry.
 //
 // Completeness: Colorado Springs police shootings match the Gazette's tallies
-// (nine in 2025, six in 2026 as of November 13, 2026). Denver is missing two
+// (nine in 2025, six in 2026 as of November 13, 2026). Denver is missing one
 // of the eleven 2025 shootings listed by the Office of the Independent Monitor
-// (January 21 and January 27, 2025), which had no published report we could
-// link, and has no official 2026 tally. Pueblo has no published tally.
+// (January 21, 2025), which had no published report we could link, and has no
+// official 2026 tally. Pueblo has no published tally.
 //
 // Names: a person is named only when they died and the linked source names
 // them. People who survived are not named here.
@@ -35,7 +35,7 @@ export const counterSinceIso = '2026-01-01';
 export const shootingsSince = 'January 1, 2026';
 export const recordSince = 'December 9, 2024';
 export const shootingsIncompleteCities = ['Denver', 'Pueblo'];
-export const shootingsLastChecked = 'December 9, 2026';
+export const shootingsLastChecked = 'December 10, 2026';
 
 export const policeShootings: PoliceShooting[] = [
   {
@@ -44,8 +44,8 @@ export const policeShootings: PoliceShooting[] = [
     city: 'Denver',
     agency: 'Denver Police Department',
     location: 'Near 19th Street and Chestnut Place',
-    outcome: 'not confirmed',
-    summary: 'Police said a man who had called saying he was suicidal and armed was shot by officers, and that an officer was struck, possibly on the duty belt, with a non-serious injury.',
+    outcome: 'killed',
+    summary: 'Police said a man who had called saying he was suicidal and armed was shot by officers, and that an officer was struck, possibly on the duty belt, with a non-serious injury. The Denver Office of the Medical Examiner later listed the man\'s death.',
     sourceUrl: 'https://www.denvergazette.com/2026/11/28/denver-police-investigating-officer-shooting-downtown/',
     sourceName: 'Denver Gazette',
   },
@@ -112,8 +112,8 @@ export const policeShootings: PoliceShooting[] = [
     city: 'Denver',
     agency: 'Denver Police Department',
     location: 'Near East 50th Avenue and Washington Street',
-    outcome: 'injured',
-    summary: 'Police said the man ran toward an officer carrying a 10-inch kitchen knife and the officer fired six shots. He was hospitalized.',
+    outcome: 'killed',
+    summary: 'Police said the man ran toward an officer carrying a 10-inch kitchen knife and the officer fired six shots. He was hospitalized. He died later; the Denver Office of the Medical Examiner was notified of his death on August 30, 2026.',
     sourceUrl: 'https://www.denvergazette.com/2026/07/14/bodycam-footage-shows-denver-police-shoot-man-who-charged-officer-with-knife/',
     sourceName: 'Denver Gazette',
   },
@@ -508,6 +508,17 @@ export const policeShootings: PoliceShooting[] = [
     review: 'District attorney ruled justified, October 30, 2025',
     sourceUrl: 'https://gazette.com/2025/10/30/2-cspd-officers-found-justified-by-da-in-fatal-february-shooting/',
     sourceName: 'The Gazette',
+  },
+  {
+    date: '2025-01-27',
+    area: 'Denver',
+    city: 'Denver',
+    agency: 'Denver Police Department',
+    location: '7-Eleven near East 35th Avenue and Colorado Boulevard',
+    outcome: 'not confirmed',
+    summary: 'Police said an officer exchanged gunfire with a man outside the store about midnight, in an incident in which two men were shot and killed. Two people were arrested. The report does not say the officer\'s shots hit anyone.',
+    sourceUrl: 'https://www.denvergazette.com/2025/01/28/police-arrest-19-year-old-man-in-connection-with-fatal-7-eleven-shooting-in-denver-3558f9fc-ddb6-11ef-ac3d-4f36cd16e18c',
+    sourceName: 'Denver Gazette',
   },
   {
     date: '2024-12-17',

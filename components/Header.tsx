@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
-import BrandLogo from '@/components/BrandLogo';
+import StampLogo from '@/components/StampLogo';
 
 const NAV_ITEMS: Array<{ label: string; href: string; wideOnly?: boolean }> = [
   { label: 'About Us', href: '/about' },
@@ -44,7 +44,7 @@ export default function Header() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-1.5" aria-label="Primary">
         <Link href="/" className="flex shrink-0 items-center gap-2" aria-label="Their Names Carry On - Home">
-          <BrandLogo className="h-20" />
+          <StampLogo className="h-24" priority />
         </Link>
 
         <div className="hidden items-center gap-1 whitespace-nowrap text-[11px] font-semibold uppercase tracking-wide text-gray-200 xl:flex">

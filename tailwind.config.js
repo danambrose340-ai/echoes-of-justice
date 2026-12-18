@@ -15,7 +15,7 @@ module.exports = {
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['Merriweather', 'Georgia', 'serif'],
+        serif: ['Hellios Gothic', 'Merriweather', 'Georgia', 'serif'],
       },
       minHeight: {
         screen: '100vh',
